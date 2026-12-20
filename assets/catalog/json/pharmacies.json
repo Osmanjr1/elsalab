@@ -1,0 +1,2486 @@
+[
+ {
+  "id": 1,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – نايل بلازا",
+  "address": "ش الجمهورية، برج نايل بلازا، قريب من محكمة المنصورة الاقتصادية",
+  "phones": [
+   "19121",
+   "01210019121",
+   "01205189888"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-372394",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87+%D8%A7%D9%84+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%89&query_place_id=ChIJSzKRPQCd9xQRWuyWi5l8Znc"
+  ],
+  "lat": 31.0472625,
+  "lng": 31.3769092,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87+%D8%A7%D9%84+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%89&query_place_id=ChIJSzKRPQCd9xQRWuyWi5l8Znc",
+  "rating": 5,
+  "ratingCount": 4,
+  "sharedPhones": [
+   "19121",
+   "01210019121",
+   "01205189888"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2,
+  "name": "Sally Pharmacies(16409)- Midan Al Mahata Branch",
+  "address": "برج الاطباء بجوار فندق مارشال، ميدان المحطة، Mansoura Qism 2, El Mansoura 2, Dakahlia Governorate 35512, Egypt",
+  "phones": [
+   "16409",
+   "0502336233",
+   "0502335233"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Sally+Pharmacies%2816409%29-+Midan+Al+Mahata+Branch&query_place_id=ChIJg0JsNfSd9xQRfxnInyxNUA8",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+  ],
+  "lat": 31.0459036,
+  "lng": 31.3880163,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sally+Pharmacies%2816409%29-+Midan+Al+Mahata+Branch&query_place_id=ChIJg0JsNfSd9xQRfxnInyxNUA8",
+  "rating": 5,
+  "ratingCount": 1,
+  "sourceNote": "Sally, Mahatta Sq, Physicians Tower beside Marshal Hotel",
+  "sharedPhones": [
+   "16409",
+   "0502336233",
+   "0502335233"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://dalil140.com/category/ar/pharmacies/el-dakahleya",
+  "logo_file": "images/pharmacies/sally_pharmacies.png",
+  "logo_source_url": "https://cdn.supercommerce.io/sally/uploads/3-1792662625.png",
+  "logo_is_dark": true,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 3,
+  "name": "صيدليات العزبى – ش بنك مصر",
+  "address": "17 ش بنك مصر، المنصورة",
+  "phones": [
+   "19600"
+  ],
+  "sourceUrl": "https://hotlines.tel/branch/72726",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.google.com/maps/search/?api=1&query=El+Ezaby+Pharmacy&query_place_id=ChIJaw2ZDYWd9xQR-sH_SXpP_KU"
+  ],
+  "lat": 31.0462722,
+  "lng": 31.384973,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+Ezaby+Pharmacy&query_place_id=ChIJaw2ZDYWd9xQR-sH_SXpP_KU",
+  "rating": 3.5999999046325684,
+  "ratingCount": 14,
+  "sharedPhones": [
+   "19600"
+  ],
+  "phoneKind": "hotline",
+  "logo_file": "images/pharmacies/ezaby_header.png",
+  "logo_source_url": "https://elezabypharmacy.com/wp-content/uploads/2025/11/Logos-white-Blue-Hotline-05-e1768126891593.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 4,
+  "name": "El Ezaby Pharmacy",
+  "address": "Suez Canal St El Mokhtar, Btorell, Suez Canal, المنصورة (قسم 2)، ثان المنصورة، محافظة الدقهلية 35511, Egypt",
+  "phones": [
+   "19600",
+   "01112319600",
+   "01096268131"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=El+Ezaby+Pharmacy&query_place_id=ChIJ57yRWp6d9xQRTzAb41SJmck",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/el-ezaby-pharmacies-99370/branches/mansoura-19794"
+  ],
+  "lat": 31.04995,
+  "lng": 31.39763,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+Ezaby+Pharmacy&query_place_id=ChIJ57yRWp6d9xQRTzAb41SJmck",
+  "rating": 4.099999904632568,
+  "ratingCount": 85,
+  "sourceNote": "Suez Canal St El Mokhtar, Toril branch",
+  "sharedPhones": [
+   "19600"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/el-ezaby-pharmacies-99370/branches/mansoura-19794",
+  "logo_file": "images/pharmacies/ezaby_header.png",
+  "logo_source_url": "https://elezabypharmacy.com/wp-content/uploads/2025/11/Logos-white-Blue-Hotline-05-e1768126891593.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 5,
+  "name": "صيدليات سيف",
+  "address": "103 El Gomhouria St, Mansoura Qism 2, El Mansoura, Dakahlia Governorate 7650912, Egypt",
+  "phones": [],
+  "lat": 31.0469641,
+  "lng": 31.3732919,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA+%D8%B3%D9%8A%D9%81&query_place_id=ChIJyd4Aw8ad9xQRQglglZz45lc",
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA+%D8%B3%D9%8A%D9%81&query_place_id=ChIJyd4Aw8ad9xQRQglglZz45lc",
+  "sourceName": "Google Maps",
+  "rating": 5,
+  "ratingCount": 2,
+  "checked": "2026-11-20",
+  "sharedPhones": [],
+  "additionalSources": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/seif.png",
+  "logo_source_url": "https://seif-online.com/storage/seif-pharmacies/uploads/logo%20700%20X%20350%20A-1746024685.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 6,
+  "name": "صيدلية الطرشوبي حي الجامعة - Eltarshoubi Pharmacy",
+  "address": "أمام القرية الأولمبية, Gehan Al Sadat, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650136, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%8A+%D8%AD%D9%8A+%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9+-+Eltarshoubi+Pharmacy&query_place_id=ChIJ5yLuiImd9xQRwqX-NYI6338",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0361924,
+  "lng": 31.359787,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%8A+%D8%AD%D9%8A+%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9+-+Eltarshoubi+Pharmacy&query_place_id=ChIJ5yLuiImd9xQRwqX-NYI6338",
+  "rating": 4.900000095367432,
+  "ratingCount": 58,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 200,
+  "name": "Pharmacy Trashwby",
+  "address": "29PH+XQM, Port Saeed, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650874, Egypt",
+  "phones": [
+   "0502346060"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Trashwby&query_place_id=ChIJkY-JXbad9xQR_icl7_KPWkk",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://hotlines.tel/branches/area/El%20mansoura/989",
+   "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+  ],
+  "lat": 31.0374626,
+  "lng": 31.3794165,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Trashwby&query_place_id=ChIJkY-JXbad9xQR_icl7_KPWkk",
+  "rating": 4.199999809265137,
+  "ratingCount": 93,
+  "sourceNote": "Tarshouby chain branch at El Sekka El Gadida St off Port Said St per hotlines.tel/dalil140",
+  "identityUncertain": true,
+  "sharedPhones": [
+   "0502346060"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://hotlines.tel/branches/area/El%20mansoura/989",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 201,
+  "name": "صيدليه منير",
+  "address": "شارع بوتارى توريل، Mansoura Qism 2, El Mansoura 2, Dakahlia Governorate 7661311, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87+%D9%85%D9%86%D9%8A%D8%B1&query_place_id=ChIJl8ENWZ6d9xQRJdspJLeu-5I",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0501826,
+  "lng": 31.3972916,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87+%D9%85%D9%86%D9%8A%D8%B1&query_place_id=ChIJl8ENWZ6d9xQRJdspJLeu-5I",
+  "rating": 3.299999952316284,
+  "ratingCount": 11,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/monir.png",
+  "logo_source_url": "https://www.facebook.com/p/Moneer-Pharmacy-100087669259079/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 202,
+  "name": "Walid El Tarshouby Pharmacies",
+  "address": "ش Bank Masr, Mansoura Qism 2, El Mansoura, Dakahlia Governorate 7652243, Egypt",
+  "phones": [
+   "0502260407"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Walid+El+Tarshouby+Pharmacies&query_place_id=ChIJ2VNEZryd9xQRpTKf5E2Pnw4",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://hotlines.tel/branches/area/El%20mansoura/989"
+  ],
+  "lat": 31.0459933,
+  "lng": 31.3850152,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Walid+El+Tarshouby+Pharmacies&query_place_id=ChIJ2VNEZryd9xQRpTKf5E2Pnw4",
+  "rating": 4,
+  "ratingCount": 62,
+  "sourceNote": "Bank Misr St branch per hotlines.tel",
+  "sharedPhones": [],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://hotlines.tel/branches/area/El%20mansoura/989",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 203,
+  "name": "صيدليه الرحمه",
+  "address": "Mansoura, المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 35511, Egypt",
+  "phones": [
+   "01060074411",
+   "0502240965"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87+%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%87&query_place_id=ChIJR_v1iZ2d9xQRjdPJIYm6_LU",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/el-rahma-pharmacy-671681/branches/el-mansoura-671681"
+  ],
+  "lat": 31.0427747,
+  "lng": 31.374913,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87+%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%87&query_place_id=ChIJR_v1iZ2d9xQRjdPJIYm6_LU",
+  "rating": 5,
+  "ratingCount": 2,
+  "sourceNote": "El Rahma Pharmacy, Mohamed Fathy St off El Gomhoureya St per dawaagate",
+  "sharedPhones": [],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/el-rahma-pharmacy-671681/branches/el-mansoura-671681",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 204,
+  "name": "El Embaby Pharmacy",
+  "address": "Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650047, Egypt",
+  "phones": [
+   "01101012342",
+   "0502215448",
+   "0502227811",
+   "0502227800"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=El+Embaby+Pharmacy&query_place_id=ChIJVRgTkMad9xQRhoaBFtstvUs",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/el-embaby-pharmacy-184508/branches/27573"
+  ],
+  "lat": 31.04654099999999,
+  "lng": 31.372089,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+Embaby+Pharmacy&query_place_id=ChIJVRgTkMad9xQRhoaBFtstvUs",
+  "rating": 4,
+  "ratingCount": 21,
+  "sourceNote": "phones from dawaagate El Embaby Mansoura page",
+  "sharedPhones": [
+   "01101012342",
+   "0502215448",
+   "0502227811",
+   "0502227800"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/el-embaby-pharmacy-184508/branches/27573",
+  "logo_file": "images/pharmacies/embaby.png",
+  "logo_source_url": "https://www.facebook.com/EmbabyPharmacy3/#",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 205,
+  "name": "Pharmacy Tarshouby",
+  "address": "29P5+39J, Gehan Al Sadat, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650015, Egypt",
+  "phones": [
+   "0502203030",
+   "0502203333",
+   "19121",
+   "01210019121",
+   "01205189888"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Tarshouby&query_place_id=ChIJN4o5FSuc9xQR4jWj9mTO0f0",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.pharmatop1.com/mansoura-pharmacies/",
+   "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-108891",
+   "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+  ],
+  "lat": 31.035223,
+  "lng": 31.3584003,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Tarshouby&query_place_id=ChIJN4o5FSuc9xQR4jWj9mTO0f0",
+  "rating": 4,
+  "ratingCount": 133,
+  "sourceNote": "Tarshouby branch at El Gomhoureya x Gehan; chain attribution per cross-source phone match",
+  "identityUncertain": true,
+  "sharedPhones": [
+   "19121",
+   "01210019121",
+   "01205189888"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.pharmatop1.com/mansoura-pharmacies/",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 206,
+  "name": "El Bastawisi Pharmacy",
+  "address": "29WC+798, El Gomhouria St, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650752, Egypt",
+  "phones": [
+   "0502333333",
+   "0502364748",
+   "01017080572"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=El+Bastawisi+Pharmacy&query_place_id=ChIJJ7ny1sWd9xQRF9nVq5O-lE0",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/el-bastawisy-pharmacy-178964/branches/el-mansoura-178964"
+  ],
+  "lat": 31.0456654,
+  "lng": 31.3709631,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+Bastawisi+Pharmacy&query_place_id=ChIJJ7ny1sWd9xQRF9nVq5O-lE0",
+  "rating": 3.700000047683716,
+  "ratingCount": 82,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/el-bastawisy-pharmacy-178964/branches/el-mansoura-178964",
+  "logo_file": "images/pharmacies/bastawisi.png",
+  "logo_source_url": "https://www.facebook.com/p/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B3%D8%B7%D9%88%D9%8A%D8%B3%D9%8A-El-Bastawesy-Pharmacy-100068250438553/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 207,
+  "name": "Misr Pharmacies",
+  "address": "392V+6VR, El-Gaish St, Mansoura Qism 2, El Mansoura 2, Dakahlia Governorate 7660254, Egypt",
+  "phones": [
+   "19110",
+   "01012244226",
+   "01034419110"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Misr+Pharmacies&query_place_id=ChIJfSL_0Z6d9xQRXS_C4g9AEFs",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/misr-pharmacies-95079/branches/mansoura-654331",
+   "https://hotlines.tel/branches/area/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9/958"
+  ],
+  "lat": 31.0506028,
+  "lng": 31.394649,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Misr+Pharmacies&query_place_id=ChIJfSL_0Z6d9xQRXS_C4g9AEFs",
+  "rating": 3.700000047683716,
+  "ratingCount": 15,
+  "sourceNote": "442 El Geish St, Governorate Tower",
+  "sharedPhones": [
+   "19110"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/misr-pharmacies-95079/branches/mansoura-654331",
+  "logo_file": "images/pharmacies/misr_pharmacies.png",
+  "logo_source_url": "https://www.facebook.com/MisrPharmaciesOfficial/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 208,
+  "name": "Al-Abdellatif Altarshouby Pharmacy صيدلية آل عبد اللطيف الطرشوبي",
+  "address": "أمام كلية الحقوق, El Gomhouria St, Mit Khamis WA Kafr Al Mougi, El Mansoura 1, Dakahlia Governorate 35511, Egypt",
+  "phones": [
+   "19121",
+   "01210019121",
+   "01205189888",
+   "0502200121",
+   "0502200070"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Al-Abdellatif+Altarshouby+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A2%D9%84+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%8A&query_place_id=ChIJqXCMuted9xQRq_M-ANy5qgs",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-142036",
+   "https://www.pharmatop1.com/mansoura-pharmacies/"
+  ],
+  "lat": 31.0456824,
+  "lng": 31.3558418,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Al-Abdellatif+Altarshouby+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A2%D9%84+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%8A&query_place_id=ChIJqXCMuted9xQRq_M-ANy5qgs",
+  "rating": 4.300000190734863,
+  "ratingCount": 27,
+  "sourceNote": "opposite Faculty of Law branch",
+  "sharedPhones": [
+   "19121",
+   "01210019121",
+   "01205189888"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-142036",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 209,
+  "name": "El badrawy pharmacy - صيدلية البدراوى",
+  "address": "Kamal abd el razik, جيهان السادات، st, اول المنصورة، محافظة الدقهلية 35511, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=El+badrawy+pharmacy+-+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%A8%D8%AF%D8%B1%D8%A7%D9%88%D9%89&query_place_id=ChIJY2YdP12d9xQR_mFu-IeLKWw",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.041303,
+  "lng": 31.3653669,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+badrawy+pharmacy+-+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%A8%D8%AF%D8%B1%D8%A7%D9%88%D9%89&query_place_id=ChIJY2YdP12d9xQR_mFu-IeLKWw",
+  "rating": 5,
+  "ratingCount": 5,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/badrawy.png",
+  "logo_source_url": "https://www.facebook.com/101108292382743",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 210,
+  "name": "صيدلية عاصم",
+  "address": "29PQ+R8H، أبرهيم عباس، Mansoura Qism 2, El Mansoura, Dakahlia Governorate 7660113, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B9%D8%A7%D8%B5%D9%85&query_place_id=ChIJhcYAI7Cd9xQRgjID2dLB9Kg",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0371677,
+  "lng": 31.3884159,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B9%D8%A7%D8%B5%D9%85&query_place_id=ChIJhcYAI7Cd9xQRgjID2dLB9Kg",
+  "rating": 4.400000095367432,
+  "ratingCount": 13,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 211,
+  "name": "El Ezaby Pharmacy",
+  "address": "University, El Gomhorya St, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 35511, Egypt",
+  "phones": [
+   "19600"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=El+Ezaby+Pharmacy&query_place_id=ChIJj_ZTSLud9xQRGmDytF-YKhM",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://hotlines.tel/branch/72727"
+  ],
+  "lat": 31.0445931,
+  "lng": 31.36664249999999,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+Ezaby+Pharmacy&query_place_id=ChIJj_ZTSLud9xQRGmDytF-YKhM",
+  "rating": 4.400000095367432,
+  "ratingCount": 121,
+  "sourceNote": "El Ezaby hotline 19600; University district branch",
+  "sharedPhones": [
+   "19600"
+  ],
+  "phoneKind": "hotline",
+  "phoneSourceUrl": "https://hotlines.tel/branch/72727",
+  "logo_file": "images/pharmacies/ezaby_header.png",
+  "logo_source_url": "https://elezabypharmacy.com/wp-content/uploads/2025/11/Logos-white-Blue-Hotline-05-e1768126891593.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 212,
+  "name": "Asker pharmacy صيدلية عسكر",
+  "address": "Abd al Monem Riad St, Mansoura Qism 2, El Mansoura 2, Dakahlia Governorate 7661870, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Asker+pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B9%D8%B3%D9%83%D8%B1&query_place_id=ChIJWT4JUamd9xQRk1WX2KVEMdA",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0575347,
+  "lng": 31.4057067,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Asker+pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B9%D8%B3%D9%83%D8%B1&query_place_id=ChIJWT4JUamd9xQRk1WX2KVEMdA",
+  "rating": 5,
+  "ratingCount": 2,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/asker.png",
+  "logo_source_url": "https://www.facebook.com/askarpharmacy944/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 214,
+  "name": "El Isaaf New Pharmacy",
+  "address": "29QC+QCC، el galaa st.، Mansoura Qism 2, EL DAKAHLEYA، Dakahlia Governorate 7650730, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=El+Isaaf+New+Pharmacy&query_place_id=ChIJOwY9lM6d9xQRfUgn64CqP1M",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0394422,
+  "lng": 31.3710252,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+Isaaf+New+Pharmacy&query_place_id=ChIJOwY9lM6d9xQRfUgn64CqP1M",
+  "rating": 4,
+  "ratingCount": 33,
+  "sourceNote": "El Isaaf New Pharmacy, El Galaa St",
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 215,
+  "name": "El Ezaby Pharmacy",
+  "address": "برج الفتح الاسلامى - ش 4 -امتداد ش جيهان, أرض الخماسية, المنصورة (قسم 2)، اول المنصورة، محافظة الدقهلية 7650130, Egypt",
+  "phones": [
+   "19600"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=El+Ezaby+Pharmacy&query_place_id=ChIJDStSkoqd9xQRPrWGhXuvbUU",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://hotlines.tel/branch/72725"
+  ],
+  "lat": 31.0352825,
+  "lng": 31.3588139,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+Ezaby+Pharmacy&query_place_id=ChIJDStSkoqd9xQRPrWGhXuvbUU",
+  "rating": 4,
+  "ratingCount": 28,
+  "sourceNote": "El Ezaby, St 4 ext. Gehan St, El Fath El Islamy Tower",
+  "sharedPhones": [
+   "19600"
+  ],
+  "phoneKind": "hotline",
+  "phoneSourceUrl": "https://hotlines.tel/branch/72725",
+  "logo_file": "images/pharmacies/ezaby_header.png",
+  "logo_source_url": "https://elezabypharmacy.com/wp-content/uploads/2025/11/Logos-white-Blue-Hotline-05-e1768126891593.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 216,
+  "name": "صيدليه الحياه",
+  "address": "El-Galaa, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650544, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87+%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D9%87&query_place_id=ChIJsT9YyPKd9xQR288ekEYGFvM",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.038835,
+  "lng": 31.3720421,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87+%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D9%87&query_place_id=ChIJsT9YyPKd9xQR288ekEYGFvM",
+  "rating": 3,
+  "ratingCount": 4,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 217,
+  "name": "صيدالية د/علاء",
+  "address": "47 Abd El-Salam Aref, Mansoura Qism 2, El Mansoura, Dakahlia Governorate 7660121, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9+%D8%AF%2F%D8%B9%D9%84%D8%A7%D8%A1&query_place_id=ChIJCcCybved9xQREDs9Ol8MGcE",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0351885,
+  "lng": 31.3898904,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9+%D8%AF%2F%D8%B9%D9%84%D8%A7%D8%A1&query_place_id=ChIJCcCybved9xQREDs9Ol8MGcE",
+  "rating": 5,
+  "ratingCount": 1,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 218,
+  "name": "صيدلية الملك الكامل",
+  "address": "شارع Abd El-Moneim Riad, Mansoura Qism 2, El Mansoura 2, Dakahlia Governorate 7661702, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D9%85%D9%84%D9%83+%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84&query_place_id=ChIJGzEUVQCd9xQRFGyaoSES3l4",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0539019,
+  "lng": 31.4034641,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D9%85%D9%84%D9%83+%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84&query_place_id=ChIJGzEUVQCd9xQRFGyaoSES3l4",
+  "rating": 2.799999952316284,
+  "ratingCount": 4,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/malek_toreil.png",
+  "logo_source_url": "https://www.facebook.com/p/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%AA%D9%88%D8%B1%D9%8A%D9%84-%D9%88%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-100063767874762/",
+  "logo_is_dark": false,
+  "logo_is_artwork": true
+ },
+ {
+  "id": 219,
+  "name": "صيدلية سندوب",
+  "address": "ميدان سندوب ش البحر بجوار كافيتريا كوكب الشرق، المنصورة، الدقهلية،، 299R+3HC, Menyat Sandoub, El Mansoura 1, Dakahlia Governorate, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B3%D9%86%D8%AF%D9%88%D8%A8&query_place_id=ChIJO1FUw9md9xQRpq0sIIZoq_Y",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0176774,
+  "lng": 31.3913891,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B3%D9%86%D8%AF%D9%88%D8%A8&query_place_id=ChIJO1FUw9md9xQRpq0sIIZoq_Y",
+  "rating": 5,
+  "ratingCount": 3,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/sandoub.png",
+  "logo_source_url": "https://www.facebook.com/p/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%B3%D9%86%D8%AF%D9%88%D8%A8-Sandoub-Pharmacy-100063944284942/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 220,
+  "name": "صيدلية حسين",
+  "address": "برج الأشقر شارع الجلاء بالقرب من بوابة الجامعة - حى، 29R8+64G, El-Galaa, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650165, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%AD%D8%B3%D9%8A%D9%86&query_place_id=ChIJL3M549Gd9xQRg8oGo0yxF_w",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0405629,
+  "lng": 31.3653354,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%AD%D8%B3%D9%8A%D9%86&query_place_id=ChIJL3M549Gd9xQRg8oGo0yxF_w",
+  "rating": 4,
+  "ratingCount": 1,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/hussein.png",
+  "logo_source_url": "https://www.facebook.com/DrHusseinpharmacy/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 221,
+  "name": "(( صيدليات الدكتور محمد ممدوح قابيل (( صيدلية عمر بن الخطاب",
+  "address": "Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650104, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%28%28+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA+%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1+%D9%85%D8%AD%D9%85%D8%AF+%D9%85%D9%85%D8%AF%D9%88%D8%AD+%D9%82%D8%A7%D8%A8%D9%8A%D9%84+%28%28+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B9%D9%85%D8%B1+%D8%A8%D9%86+%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8&query_place_id=ChIJ94MdCiuc9xQRlC_T8oESZxY",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0341678,
+  "lng": 31.3580915,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%28%28+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA+%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1+%D9%85%D8%AD%D9%85%D8%AF+%D9%85%D9%85%D8%AF%D9%88%D8%AD+%D9%82%D8%A7%D8%A8%D9%8A%D9%84+%28%28+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B9%D9%85%D8%B1+%D8%A8%D9%86+%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8&query_place_id=ChIJ94MdCiuc9xQRlC_T8oESZxY",
+  "rating": 4.699999809265137,
+  "ratingCount": 60,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/qabil.png",
+  "logo_source_url": "https://www.facebook.com/eldoctor.pharmacies.1991/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 224,
+  "name": "Sally Pharmacy صيدلية سالي 16409",
+  "address": "El Gomhouria St, El Mansoura 1, Dakahlia Governorate 7650044, Egypt",
+  "phones": [
+   "16409",
+   "0502202535",
+   "0502336233",
+   "0502335233",
+   "0502300333",
+   "0502304443",
+   "01000087932"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Sally+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B3%D8%A7%D9%84%D9%8A+16409&query_place_id=ChIJ-2-1wp-d9xQRQyf5eZQspZg",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241"
+  ],
+  "lat": 31.04491389999999,
+  "lng": 31.3646449,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sally+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B3%D8%A7%D9%84%D9%8A+16409&query_place_id=ChIJ-2-1wp-d9xQRQyf5eZQspZg",
+  "rating": 4,
+  "ratingCount": 26,
+  "sourceNote": "Sally El Gomhoureya St, Rania Tower, opposite Mansoura University hospitals",
+  "sharedPhones": [
+   "16409",
+   "0502336233",
+   "0502335233",
+   "0502300333",
+   "0502304443",
+   "01000087932"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241",
+  "logo_file": "images/pharmacies/sally_pharmacies.png",
+  "logo_source_url": "https://cdn.supercommerce.io/sally/uploads/3-1792662625.png",
+  "logo_is_dark": true,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 225,
+  "name": "Hamdy Pharmacy صيدلية حمدي",
+  "address": "جيهان السادات، ميت خميس وكفر الموجي، المنصورة،، 29V7+3XM, El Mansoura 1, Dakahlia Governorate 7650171, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Hamdy+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%AD%D9%85%D8%AF%D9%8A&query_place_id=ChIJ7aqDMtCd9xQRyLfafat_nDo",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0427191,
+  "lng": 31.3649375,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hamdy+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%AD%D9%85%D8%AF%D9%8A&query_place_id=ChIJ7aqDMtCd9xQRyLfafat_nDo",
+  "rating": 3.5,
+  "ratingCount": 11,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/hamdy.png",
+  "logo_source_url": "https://www.facebook.com/hamdypharmacy/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 226,
+  "name": "صيدلية الجعيدي - Algeaidy Pharmacy",
+  "address": "أمام برج عصفور، Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 35514, Egypt",
+  "phones": [
+   "0502217446",
+   "01000397476"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%AC%D8%B9%D9%8A%D8%AF%D9%8A+-+Algeaidy+Pharmacy&query_place_id=ChIJ8zCf3_Z1WBQRNk4rGWyhwvU",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/el-gaeidy-pharmacy-184732/branches/el-mansoura-184732"
+  ],
+  "lat": 31.0301027,
+  "lng": 31.3693336,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%AC%D8%B9%D9%8A%D8%AF%D9%8A+-+Algeaidy+Pharmacy&query_place_id=ChIJ8zCf3_Z1WBQRNk4rGWyhwvU",
+  "rating": 5,
+  "ratingCount": 9,
+  "sourceNote": "Samia El Gamal St",
+  "sharedPhones": [],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/el-gaeidy-pharmacy-184732/branches/el-mansoura-184732",
+  "logo_file": "images/pharmacies/geaidy.png",
+  "logo_source_url": "https://www.facebook.com/Algeaidy.pharmacy/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 227,
+  "name": "صيدلية الجامعه الجديدة",
+  "address": "El Gomhouria St, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650046, Egypt",
+  "phones": [
+   "0502217434"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%87+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9&query_place_id=ChIJHbWsDwCd9xQRmJJC2AYhBoY",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/el-gamaa-el-gadeda-pharmacy-184726/branches/el-mansoura-184726"
+  ],
+  "lat": 31.04502399999999,
+  "lng": 31.3690309,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%87+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9&query_place_id=ChIJHbWsDwCd9xQRmJJC2AYhBoY",
+  "rating": 5,
+  "ratingCount": 1,
+  "sourceNote": "El Gomhoureya St, beside Linza patisserie",
+  "sharedPhones": [],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/el-gamaa-el-gadeda-pharmacy-184726/branches/el-mansoura-184726",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 229,
+  "name": "Al-Abdellatif Altarshouby Pharmacy صيدلية آل عبد اللطيف الطرشوبي",
+  "address": "El-Safwa Tower, Gamaa District, Mit Badr Khamees, El Mansoura 1, Dakahlia Governorate 35511, Egypt",
+  "phones": [
+   "19121",
+   "01210019121",
+   "01205189888"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Al-Abdellatif+Altarshouby+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A2%D9%84+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%8A&query_place_id=ChIJya4eE8Wd9xQRvjTMpA4Ydgo",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/suez-canal-st-mansoura-dakahlia-694304"
+  ],
+  "lat": 31.0311259,
+  "lng": 31.3558693,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Al-Abdellatif+Altarshouby+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A2%D9%84+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%8A&query_place_id=ChIJya4eE8Wd9xQRvjTMpA4Ydgo",
+  "rating": 3.5,
+  "ratingCount": 13,
+  "sourceNote": "Suez Canal St, El Safwa Tower, University district",
+  "sharedPhones": [
+   "19121",
+   "01210019121",
+   "01205189888"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/suez-canal-st-mansoura-dakahlia-694304",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 230,
+  "name": "صيدليات خليفة - Khalefa pharmacies - فرع المشاية",
+  "address": "برج المزاحى، El Gomhouria St, Mit Khamis WA Kafr Al Mougi, El Mansoura 1, Dakahlia Governorate 35511, Egypt",
+  "phones": [
+   "0502281777",
+   "19045",
+   "0502201074",
+   "01013326661",
+   "01555559170"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA+%D8%AE%D9%84%D9%8A%D9%81%D8%A9+-+Khalefa+pharmacies+-+%D9%81%D8%B1%D8%B9+%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%8A%D8%A9&query_place_id=ChIJtTqs73ie9xQRM85hDmZBlfk",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/khalefa-pharmacies-545988/branches/el-mansoura-545988"
+  ],
+  "lat": 31.0453287,
+  "lng": 31.3528903,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA+%D8%AE%D9%84%D9%8A%D9%81%D8%A9+-+Khalefa+pharmacies+-+%D9%81%D8%B1%D8%B9+%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%8A%D8%A9&query_place_id=ChIJtTqs73ie9xQRM85hDmZBlfk",
+  "rating": 4.099999904632568,
+  "ratingCount": 32,
+  "sourceNote": "El Mashaya El Sofleya St, opposite Ramada hotel",
+  "sharedPhones": [
+   "19045"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/khalefa-pharmacies-545988/branches/el-mansoura-545988",
+  "logo_file": "images/pharmacies/khalefa.png",
+  "logo_source_url": "https://www.facebook.com/khalefapharmacies",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 231,
+  "name": "ShajretElDor Pharmacy - صيدلية شجرة الدر",
+  "address": "Al Mashayah Al Sofleyah, Mit Khamis WA Kafr Al Mougi, El Mansoura 1, Dakahlia Governorate 7650043, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=ShajretElDor+Pharmacy+-+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B4%D8%AC%D8%B1%D8%A9+%D8%A7%D9%84%D8%AF%D8%B1&query_place_id=ChIJM9-iIzyd9xQRBenNzj17-wU",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0449233,
+  "lng": 31.3632031,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=ShajretElDor+Pharmacy+-+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%B4%D8%AC%D8%B1%D8%A9+%D8%A7%D9%84%D8%AF%D8%B1&query_place_id=ChIJM9-iIzyd9xQRBenNzj17-wU",
+  "rating": 4.300000190734863,
+  "ratingCount": 3,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 233,
+  "name": "Al-Abdellatif Altarshouby Pharmacy صيدلية آل عبد اللطيف الطرشوبي",
+  "address": "Next To Otobeesy, and in front of International Station, El-Gaish St, Mansoura Qism 2, El Mansoura 2, Dakahlia Governorate 35511, Egypt",
+  "phones": [
+   "19121",
+   "01210019121",
+   "01205189888",
+   "0502303044",
+   "0502303533"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Al-Abdellatif+Altarshouby+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A2%D9%84+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%8A&query_place_id=ChIJXx_DlKGd9xQRKNwkTbYPqGo",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/al-abdellatif-altarshouby-pharmacy-19786",
+   "https://www.pharmatop1.com/mansoura-pharmacies/",
+   "https://hotlines.tel/en/branch/5301"
+  ],
+  "lat": 31.04556779999999,
+  "lng": 31.395443,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=Al-Abdellatif+Altarshouby+Pharmacy+%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D8%A2%D9%84+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D9%84%D8%B7%D9%8A%D9%81+%D8%A7%D9%84%D8%B7%D8%B1%D8%B4%D9%88%D8%A8%D9%8A&query_place_id=ChIJXx_DlKGd9xQRKNwkTbYPqGo",
+  "rating": 4.199999809265137,
+  "ratingCount": 109,
+  "sourceNote": "El Geish St, in front of the International Station",
+  "sharedPhones": [
+   "19121",
+   "01210019121",
+   "01205189888"
+  ],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/al-abdellatif-altarshouby-pharmacy-19786",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 234,
+  "name": "El-araby pharmacy",
+  "address": "بجوار مطعم كاتشب امام، الدفاع المدنى، Al Teraa St, Mansoura Qism 2, El Mansoura 1, Dakahlia Governorate 7650030, Egypt",
+  "phones": [],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=El-araby+pharmacy&query_place_id=ChIJ9-QvYtad9xQRyzpLi7lXE58",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "lat": 31.0378126,
+  "lng": 31.3618448,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=El-araby+pharmacy&query_place_id=ChIJ9-QvYtad9xQRyzpLi7lXE58",
+  "rating": 1,
+  "ratingCount": 1,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 300,
+  "name": "صيدلية ياسين",
+  "address": "29WP+76M، Unnamed Road، Mansoura Qism 2, El Mansoura, Dakahlia Governorate 7660011, Egypt",
+  "phones": [
+   "0502316470",
+   "01022770807"
+  ],
+  "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D9%8A%D8%A7%D8%B3%D9%8A%D9%86&query_place_id=ChIJ68TlYbyd9xQRRVgZiSRuzwI",
+  "sourceName": "Google Maps",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+  ],
+  "lat": 31.0457623,
+  "lng": 31.3855383,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9+%D9%8A%D8%A7%D8%B3%D9%8A%D9%86&query_place_id=ChIJ68TlYbyd9xQRRVgZiSRuzwI",
+  "rating": 4.300000190734863,
+  "ratingCount": 32,
+  "sourceNote": "Yassin Pharmacy, El Imam El Leithy St off Suez Canal St",
+  "sharedPhones": [],
+  "phoneKind": "",
+  "phoneSourceUrl": "https://dalil140.com/category/ar/pharmacies/el-dakahleya",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2034,
+  "name": "صيدليات رشدي – المنصورة (كير سابقاً/حالياً)",
+  "address": "20 ش حسين بك، الحسينية، المنصورة",
+  "phones": [
+   "0502230281",
+   "01282532534"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/roshdy-pharmacies/branches/26081",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://egmaps.com/place?id=4dc9fdff-60bf-46d3-b092-0078d3edbed7",
+   "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+  ],
+  "aliases": [
+   "صيدليات كير – المنصورة (ش حسين بك)"
+  ],
+  "identityUncertain": true,
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2036,
+  "name": "صيدليات كير – المنصورة (ش الخلفاء الراشدين)",
+  "address": "40 ش الخلفاء الراشدين، المنصورة",
+  "phones": [
+   "0502222802"
+  ],
+  "sourceUrl": "https://egmaps.com/place?id=1700f67a-7352-4ddb-9eb3-e42d77178d09",
+  "sourceName": "EgMaps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/care.png",
+  "logo_source_url": "https://care-pharmacies.com/images/W0vbYOI8Ym5ORJpsTeU1wx6yG8.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2037,
+  "name": "صيدليات سالى – أحمد ماهر",
+  "address": "ش أحمد ماهر، المنصورة",
+  "phones": [
+   "16409",
+   "0502336233",
+   "0502335233",
+   "0502300333",
+   "0502304443",
+   "01000087932"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/mansoura-19788",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16409",
+   "0502336233",
+   "0502335233",
+   "0502300333",
+   "0502304443",
+   "01000087932"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/sally_pharmacies.png",
+  "logo_source_url": "https://cdn.supercommerce.io/sally/uploads/3-1792662625.png",
+  "logo_is_dark": true,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2038,
+  "name": "صيدليات سالى – المشاية السفلية",
+  "address": "ش المشاية السفلية، داخل نادي جزيرة الورد الرياضي، المنصورة",
+  "phones": [
+   "16409",
+   "0502336233",
+   "0502335233",
+   "0502300333",
+   "0502304443"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-mashaya-el-sofleya-st-mansoura-dakahlia-694255",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16409",
+   "0502336233",
+   "0502335233",
+   "0502300333",
+   "0502304443"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/sally_pharmacies.png",
+  "logo_source_url": "https://cdn.supercommerce.io/sally/uploads/3-1792662625.png",
+  "logo_is_dark": true,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2039,
+  "name": "صيدليات سالى – ش جيهان",
+  "address": "ش جيهان، متفرع من ش الجمهورية، بجوار القرية الأولمبية، المنصورة",
+  "phones": [
+   "16409",
+   "0502336233",
+   "0502335233"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/gihan-st-mansoura-dakahlia-519063",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16409",
+   "0502336233",
+   "0502335233"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/sally_pharmacies.png",
+  "logo_source_url": "https://cdn.supercommerce.io/sally/uploads/3-1792662625.png",
+  "logo_is_dark": true,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2040,
+  "name": "صيدليات سالى – ش عبد السلام عارف",
+  "address": "ش عبد السلام عارف، أمام محطة بنزين توتال، المنصورة",
+  "phones": [
+   "01091354000",
+   "16409"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/abdel-salam-aref-st-mansoura-dakahlia-694258",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16409"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/sally_pharmacies.png",
+  "logo_source_url": "https://cdn.supercommerce.io/sally/uploads/3-1792662625.png",
+  "logo_is_dark": true,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2041,
+  "name": "صيدليات سالى – ش بورسعيد",
+  "address": "ش بورسعيد، خلف مديرية الأمن، المنصورة",
+  "phones": [],
+  "sourceUrl": "https://env.mans.edu.eg/services/medicare-fund/301-contact-data/s-b-services/medicalcareunitcategory/2772-medicalcarepharmacies",
+  "sourceName": "Mansoura University",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/sally_pharmacies.png",
+  "logo_source_url": "https://cdn.supercommerce.io/sally/uploads/3-1792662625.png",
+  "logo_is_dark": true,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2042,
+  "name": "صيدلية الامبابى – المشاية السفلية",
+  "address": "ش المشاية السفلية، بجوار حلواني لابوار، المنصورة",
+  "phones": [
+   "0502215448",
+   "01101012342",
+   "0502227811",
+   "0502227800"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-embaby-pharmacy-184508/branches/el-mashaya-el-sofleya-st-mansoura-dakahlia-453360",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "0502215448",
+   "01101012342",
+   "0502227811",
+   "0502227800"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/embaby.png",
+  "logo_source_url": "https://www.facebook.com/EmbabyPharmacy3/#",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2043,
+  "name": "صيدلية الامبابى – ش عبد السلام عارف",
+  "address": "ش عبد السلام عارف، بجوار قاعة رمسيس، المنصورة",
+  "phones": [
+   "0502215448",
+   "01101012342"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-embaby-pharmacy-184508/branches/abdel-salam-aref-st-mansoura-dakahlia-694847",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "0502215448",
+   "01101012342"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/embaby.png",
+  "logo_source_url": "https://www.facebook.com/EmbabyPharmacy3/#",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2044,
+  "name": "صيدلية العطاء (صيدليات د. نبيل الطرشوبى)",
+  "address": "3 ش سكة سندوب، ميدان مشعل، أسفل مستشفى مصر التخصصي، المنصورة",
+  "phones": [
+   "0502259782"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-ataa-pharmacy-184806/branches/el-mansoura-184806",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://eltarshouby.org/ar/branches.html"
+  ],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/drnabil_tarshouby.png",
+  "logo_source_url": "https://eltarshouby.org/images/logo.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2045,
+  "name": "صيدليات د. نبيل الطرشوبى – ميدان المحطة",
+  "address": "ميدان المحطة، برج الرواد، بجوار فندق مارشال، المنصورة",
+  "phones": [
+   "0502333393",
+   "0502313366",
+   "0502317777",
+   "01095977070"
+  ],
+  "sourceUrl": "https://eltarshouby.org/ar/branches.html",
+  "sourceName": "El Tarshouby (official)",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/drnabil_tarshouby.png",
+  "logo_source_url": "https://eltarshouby.org/images/logo.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2046,
+  "name": "صيدلية الدمرداش",
+  "address": "ش مشعل، تقاطع ش بورسعيد، المنصورة",
+  "phones": [
+   "0502218687",
+   "01003953882"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-dmerdash-pharmacy-184735/branches/el-mansoura-184735",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2047,
+  "name": "صيدلية الصحة",
+  "address": "3 ش سيدي سعد، متفرع من ميدان المحطة، المنصورة",
+  "phones": [
+   "0502313067"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-seha-pharmacy-184801/branches/el-mansoura-184801",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+  ],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2048,
+  "name": "صيدلية الصيرفى",
+  "address": "ش مستشفى الصدر، بجوار مستشفى حميات المنصورة",
+  "phones": [
+   "0502243972"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-serafy-pharmacy-184802/branches/el-mansoura-184802",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2049,
+  "name": "صيدلية د. أسامة عبد النظير",
+  "address": "ش محمود شاهين، بجوار محطة بنزين وطنية، المنصورة",
+  "phones": [
+   "0502222190",
+   "01155304144"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/dr-ossama-abdel-nazeer-pharmacy-128502/branches/el-mansoura-128502",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2050,
+  "name": "صيدلية د. إبراهيم",
+  "address": "32 مساكن الشناوي ش 10، أمام مسجد الفتح، المنصورة",
+  "phones": [
+   "0502267036"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/dr-ibrahim-pharmacy-184857/branches/el-mansoura-184857",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2051,
+  "name": "صيدلية بركات",
+  "address": "113 ش الجمهورية، تقاطع ش المدير، بجوار بنك الإمارات دبي الوطني، المنصورة",
+  "phones": [
+   "0502221211",
+   "01002772758"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/barakat-pharmacy-151676/branches/el-mansoura-151676",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2052,
+  "name": "صيدلية الطرشوبى – ش الجمهورية",
+  "address": "ش الجمهورية، قريب من مستشفى طلبة جامعة المنصورة",
+  "phones": [
+   "16130",
+   "01210019121",
+   "0502365550",
+   "01050416130",
+   "01016130400",
+   "0502346060",
+   "0502544399"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-tarshouby-pharmacy-111998/branches/mansoura-180687",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16130",
+   "01210019121",
+   "0502365550",
+   "0502346060"
+  ],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2053,
+  "name": "صيدلية الطرشوبى – ش سعد زغلول (توريل الجديدة)",
+  "address": "ش سعد زغلول، توريل الجديدة، بجوار مترو ماركت، المنصورة",
+  "phones": [
+   "0502339080",
+   "16130"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-tarshouby-pharmacy-111998/branches/mansoura-649054",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16130"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2054,
+  "name": "صيدلية الطرشوبى – ش الجيش",
+  "address": "ش الجيش، بجوار زهران ماركت، المنصورة",
+  "phones": [
+   "16130",
+   "0502365550"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-tarshouby-pharmacy-111998/branches/mansoura-694350",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16130",
+   "0502365550"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2055,
+  "name": "صيدلية الطرشوبى – أول السكة الجديدة",
+  "address": "أول السكة الجديدة من ناحية بورسعيد، المنصورة",
+  "phones": [
+   "01016130530",
+   "01016130200",
+   "16130"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-tarshouby-pharmacy-111998/branches/eltarshoubi-elseka-elgededa-26076",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16130"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2057,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – ش الجلاء",
+  "address": "ش الجلاء، أمام البريد المصري، المنصورة",
+  "phones": [
+   "19121",
+   "0502222142",
+   "01210019121"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-galaa-st-mansoura-dakahlia-694307",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "19121",
+   "0502222142",
+   "01210019121"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2058,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – ش الجيش (ميدان أم كلثوم)",
+  "address": "ش الجيش، ميدان أم كلثوم، بجوار QNB الأهلي، المنصورة",
+  "phones": [
+   "19121",
+   "01210019121"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-guish-st-mansoura-dakahlia-694300",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "19121",
+   "01210019121"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2059,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – ش بورسعيد",
+  "address": "ش بورسعيد، بجوار دار ابن لقمان، المنصورة",
+  "phones": [
+   "19121",
+   "01210019121",
+   "0502390420",
+   "0502222142"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/port-said-st-mansoura-dakahlia-108898",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.pharmatop1.com/mansoura-pharmacies/"
+  ],
+  "sharedPhones": [
+   "19121",
+   "01210019121",
+   "0502222142"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2060,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – ش عبد السلام عارف",
+  "address": "ش عبد السلام عارف، بجوار خالد باستري، المنصورة",
+  "phones": [
+   "19121",
+   "01210019121"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/abdel-salam-aref-st-mansoura-dakahlia-372390",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "19121",
+   "01210019121"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2061,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – السكة الجديدة",
+  "address": "ش السكة الجديدة، متفرع من ش بورسعيد، بجوار حلواني الفيومي، المنصورة",
+  "phones": [
+   "0502346060",
+   "0502242146"
+  ],
+  "sourceUrl": "https://dalil140.com/category/ar/pharmacies/el-dakahleya",
+  "sourceName": "Dalil140",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "0502346060"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2062,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – ش الجمهورية (بجوار بنك الإسكندرية)",
+  "address": "ش الجمهورية، بجوار بنك الإسكندرية، المنصورة",
+  "phones": [
+   "0502399815",
+   "0502214445"
+  ],
+  "sourceUrl": "https://www.pharmatop1.com/mansoura-pharmacies/",
+  "sourceName": "PharmaTop1",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2063,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – ش بنك مصر",
+  "address": "ش بنك مصر، تقاطع السكة الجديدة، المنصورة",
+  "phones": [
+   "0502101800",
+   "0502101900"
+  ],
+  "sourceUrl": "https://www.pharmatop1.com/mansoura-pharmacies/",
+  "sourceName": "PharmaTop1",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2064,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – ش عبد السلام عارف (الكهرباء)",
+  "address": "ش عبد السلام عارف، أمام محطة الأتوبيس الجديد، المنصورة",
+  "phones": [
+   "0502214040"
+  ],
+  "sourceUrl": "https://www.pharmatop1.com/mansoura-pharmacies/",
+  "sourceName": "PharmaTop1",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2065,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – استاد المنصورة",
+  "address": "شارع الجيش بجوار الاستاد / أمام مجمع المحاكم، المنصورة",
+  "phones": [
+   "0502105333",
+   "0502105222"
+  ],
+  "sourceUrl": "https://www.pharmatop1.com/mansoura-pharmacies/",
+  "sourceName": "PharmaTop1",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2066,
+  "name": "صيدليات آل عبد اللطيف الطرشوبى – ش الثورة (السكة الجديدة)",
+  "address": "ش الثورة، برج الرفاعي، المنصورة",
+  "phones": [
+   "0502214948",
+   "0502375500"
+  ],
+  "sourceUrl": "https://www.pharmatop1.com/mansoura-pharmacies/",
+  "sourceName": "PharmaTop1",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/tarshouby.png",
+  "logo_source_url": "https://cdn.supercommerce.io/tarshouby/uploads/altarshouby-1720017753.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2067,
+  "name": "صيدلية الغيطى",
+  "address": "12 ش علي بن أبي طالب، توريل، المنصورة",
+  "phones": [
+   "0502334473",
+   "01091447009"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-ghitty-pharmacy-545984/branches/el-mansoura-545984",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2067.png",
+  "logo_source_url": "https://www.facebook.com/elghittypharmacy/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2068,
+  "name": "صيدلية الشوربجى",
+  "address": "ش الجلاء، بجوار مسجد البيسي، المنصورة",
+  "phones": [
+   "0502241616"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-shorbagy-pharmacy-411935/branches/el-mansoura-411935",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2069,
+  "name": "صيدلية توريل",
+  "address": "ش الإمام محمد عبده، أمام عطارة زمان، المنصورة",
+  "phones": [
+   "0502507586",
+   "01060732062"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/toril-pharmacy-184882/branches/el-mansoura-184882",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/malek_toreil.png",
+  "logo_source_url": "https://www.facebook.com/p/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%AA%D9%88%D8%B1%D9%8A%D9%84-%D9%88%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-100063767874762/",
+  "logo_is_dark": false,
+  "logo_is_artwork": true
+ },
+ {
+  "id": 2070,
+  "name": "صيدلية القدس",
+  "address": "77 ش سعد زغلول، تقاطع ش 18، المنصورة",
+  "phones": [
+   "0502315673"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-qods-pharmacy-60456/branches/el-mansoura-60456",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2071,
+  "name": "صيدلية العجمى",
+  "address": "ش قناة السويس، برج البدر، المنصورة",
+  "phones": [
+   "0502507070",
+   "0502506080",
+   "01000062856"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-agami-pharmacy-145179/branches/el-mansoura-145179",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2071.png",
+  "logo_source_url": "https://www.facebook.com/alagamypharmacy1/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2072,
+  "name": "صيدلية القطان",
+  "address": "2 ش الجيش، أمام بنك القاهرة، المنصورة",
+  "phones": [
+   "0502310583",
+   "01226838529"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-qattan-pharmacy-184810/branches/cairo-184810",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2072.png",
+  "logo_source_url": "https://www.facebook.com/groups/340621003263591/",
+  "logo_is_dark": false,
+  "logo_is_artwork": true
+ },
+ {
+  "id": 2073,
+  "name": "صيدلية الباز الجديدة",
+  "address": "ش المشاية السفلية، أمام نادي النيل، المنصورة",
+  "phones": [
+   "0502202259",
+   "0502200199",
+   "01112779564"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-baz-new-pharmacy-184964/branches/el-mansoura-184964",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2074,
+  "name": "صيدلية الأزهر",
+  "address": "3 عمارات الأمراء، ش الخلفاء الراشدين متفرع من ش عبد السلام عارف، المنصورة",
+  "phones": [
+   "0502219268"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/el-azhar-pharmacy-184515/branches/el-mansoura-184515",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2075,
+  "name": "صيدليات عامر – ش قناة السويس",
+  "address": "ش قناة السويس، بجوار ريماس لاند، المنصورة",
+  "phones": [
+   "0502245728",
+   "01029480001",
+   "01150955599",
+   "01006000767"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/amer-pharmacies-184734/branches/suez-canal-st-mansoura-dakahlia-694527",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/amer.png",
+  "logo_source_url": "https://www.facebook.com/Amer.Pharmacies.EG/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2076,
+  "name": "صيدلية د. أحمد عصمت",
+  "address": "ش عبد السلام عارف، أمام أسواق الشريف، المنصورة",
+  "phones": [
+   "0502217300",
+   "01222778014",
+   "01019965747"
+  ],
+  "sourceUrl": "https://www.dawaagate.com/pharmacy/dr-ahmed-essmat-pharmacy-184864/branches/el-mansoura-184864",
+  "sourceName": "Dawaa Gate",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2077,
+  "name": "صيدليات 19011 – ش الجيش (برج المحافظة)",
+  "address": "ش الجيش، برج المحافظة، المنصورة",
+  "phones": [
+   "19011"
+  ],
+  "sourceUrl": "https://hotlines.tel/branch/3104",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "19011"
+  ],
+  "phoneKind": "hotline",
+  "logo_file": "images/pharmacies/p19011.png",
+  "logo_source_url": "https://apps.apple.com/eg/app/19011-pharmacies/id1667173720",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2078,
+  "name": "صيدليات 19011 – ش الخلفاء الراشدين",
+  "address": "40 ش الخلفاء الراشدين، عمارة الأميرة، المنصورة",
+  "phones": [
+   "19011"
+  ],
+  "sourceUrl": "https://hotlines.tel/branch/3218",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "19011"
+  ],
+  "phoneKind": "hotline",
+  "logo_file": "images/pharmacies/p19011.png",
+  "logo_source_url": "https://apps.apple.com/eg/app/19011-pharmacies/id1667173720",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2079,
+  "name": "صيدليات 19011 – ش الجمهورية",
+  "address": "103 ش الجمهورية، المنصورة",
+  "phones": [
+   "19011"
+  ],
+  "sourceUrl": "https://hotlines.tel/branch/3188",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+  ],
+  "sharedPhones": [
+   "19011"
+  ],
+  "phoneKind": "hotline",
+  "logo_file": "images/pharmacies/p19011.png",
+  "logo_source_url": "https://apps.apple.com/eg/app/19011-pharmacies/id1667173720",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2080,
+  "name": "صيدليات 19011 – حي الجامعة (برج الهدى)",
+  "address": "حي الجامعة، برج الهدى، المنصورة",
+  "phones": [
+   "19011"
+  ],
+  "sourceUrl": "https://hotlines.tel/branch/3139",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "19011"
+  ],
+  "phoneKind": "hotline",
+  "logo_file": "images/pharmacies/p19011.png",
+  "logo_source_url": "https://apps.apple.com/eg/app/19011-pharmacies/id1667173720",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2082,
+  "name": "صيدليات العزبى – عوض الله مول",
+  "address": "ش عبد السلام عارف، داخل مول عوض الله، الدور الأرضي محل 37-38، المنصورة",
+  "phones": [
+   "19600",
+   "0502375246",
+   "0502375247"
+  ],
+  "sourceUrl": "https://dalil140.com/category/ar/pharmacies/el-dakahleya",
+  "sourceName": "Dalil140",
+  "checked": "2026-11-20",
+  "additionalSources": [
+   "https://www.pharmatop1.com/mansoura-pharmacies/"
+  ],
+  "sharedPhones": [
+   "19600"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/ezaby_header.png",
+  "logo_source_url": "https://elezabypharmacy.com/wp-content/uploads/2025/11/Logos-white-Blue-Hotline-05-e1768126891593.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2083,
+  "name": "صيدليات العزبى – المشاية السفلية",
+  "address": "ش حسني مبارك، المشاية السفلية، المنصورة",
+  "phones": [
+   "19600",
+   "0502342185",
+   "0502343628"
+  ],
+  "sourceUrl": "https://www.pharmatop1.com/mansoura-pharmacies/",
+  "sourceName": "PharmaTop1",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "19600"
+  ],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/ezaby_header.png",
+  "logo_source_url": "https://elezabypharmacy.com/wp-content/uploads/2025/11/Logos-white-Blue-Hotline-05-e1768126891593.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2084,
+  "name": "صيدليات العزبى – عبد السلام عارف (مدينة السلام)",
+  "address": "ش عبد السلام عارف، مدينة السلام، المنصورة",
+  "phones": [
+   "19600"
+  ],
+  "sourceUrl": "https://egmaps.com/place?id=6104fc20-9e6c-4c8f-ac2b-47efa044653c",
+  "sourceName": "EgMaps",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "19600"
+  ],
+  "phoneKind": "hotline",
+  "logo_file": "images/pharmacies/ezaby_header.png",
+  "logo_source_url": "https://elezabypharmacy.com/wp-content/uploads/2025/11/Logos-white-Blue-Hotline-05-e1768126891593.png",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2085,
+  "name": "صيدليات وليد الطرشوبى – ش الجمهورية (برج أمون)",
+  "address": "ش الجمهورية، برج أمون، المنصورة",
+  "phones": [
+   "0502202611"
+  ],
+  "sourceUrl": "https://hotlines.tel/branches/area/El%20mansoura/989",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2086,
+  "name": "صيدليات وليد الطرشوبى – ش الثورة (ميدان المحطة)",
+  "address": "ش الثورة، ميدان المحطة، المنصورة",
+  "phones": [
+   "0502316506"
+  ],
+  "sourceUrl": "https://hotlines.tel/branches/area/El%20mansoura/989",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2087,
+  "name": "صيدليات وليد الطرشوبى – ش الجلاء",
+  "address": "ش الجلاء، المنصورة",
+  "phones": [
+   "0502352500"
+  ],
+  "sourceUrl": "https://hotlines.tel/branches/area/El%20mansoura/989",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2088,
+  "name": "صيدليات وليد الطرشوبى – ميدان مشعل",
+  "address": "ميدان مشعل، المنصورة",
+  "phones": [
+   "0502227266"
+  ],
+  "sourceUrl": "https://hotlines.tel/branches/area/El%20mansoura/989",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2089,
+  "name": "صيدليات وليد الطرشوبى – المشاية السفلية (عمارات السعودية)",
+  "address": "1 عمارات السعودية، ش المشاية السفلية، المنصورة",
+  "phones": [],
+  "sourceUrl": "https://hotlines.tel/branches/area/El%20mansoura/989",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/walid_tarshouby.png",
+  "logo_source_url": "https://www.facebook.com/hotline16130/?locale=ar_AR",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2090,
+  "name": "ابن سينا فارما – ش الجيش",
+  "address": "ش الجيش، المنصورة",
+  "phones": [
+   "16017"
+  ],
+  "sourceUrl": "https://hotlines.tel/branches/area/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9/1003",
+  "sourceName": "hotlines.tel",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [
+   "16017"
+  ],
+  "phoneKind": "hotline",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2091,
+  "name": "صيدلية سمير",
+  "address": "ش صبري أبو علم، ميدان هابي لاند، بجوار محطة بنزين ميت حدر، المنصورة",
+  "phones": [
+   "0502310678",
+   "01069988559"
+  ],
+  "sourceUrl": "https://dalil140.com/category/ar/pharmacies/el-dakahleya",
+  "sourceName": "Dalil140",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2091.png",
+  "logo_source_url": "https://www.facebook.com/samirpharmacymans/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2092,
+  "name": "صيدلية لمعى",
+  "address": "ش سكة سندوب، متفرع من ش الجلاء، أمام مطعم المحمدي بيت الكباب، المنصورة",
+  "phones": [
+   "0502258200",
+   "0502246066"
+  ],
+  "sourceUrl": "https://dalil140.com/category/ar/pharmacies/el-dakahleya",
+  "sourceName": "Dalil140",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2092.png",
+  "logo_source_url": "https://www.facebook.com/Lamei.pharmacy2/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2093,
+  "name": "صيدلية الجامعة",
+  "address": "ش جيهان، بجوار بوابة القرية الأولمبية، المنصورة",
+  "phones": [],
+  "sourceUrl": "https://env.mans.edu.eg/services/medicare-fund/301-contact-data/s-b-services/medicalcareunitcategory/2772-medicalcarepharmacies",
+  "sourceName": "Mansoura University",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2094,
+  "name": "صيدلية إسعاف المنصورة",
+  "address": "حسين بيه، المنصورة قسم 2",
+  "phones": [],
+  "sourceUrl": "https://buy.com.eg/en/directory/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B9%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D9%87-n7641t",
+  "sourceName": "Buy Egypt",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "incompletePhones": [
+   "2016682"
+  ],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2095,
+  "name": "صيدلية سراج الدين",
+  "address": "62 ش الجمهورية، أمام كلية طب الأسنان، أول المنصورة",
+  "phones": [
+   "0502202500"
+  ],
+  "sourceUrl": "https://buy.com.eg/en/directory/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%B3%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-f10nvw",
+  "sourceName": "Buy Egypt",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2096,
+  "name": "صيدلية عبد المعبود",
+  "address": "تقسيم خطاب، المنصورة قسم 2",
+  "phones": [
+   "0502169606"
+  ],
+  "sourceUrl": "https://buy.com.eg/ar/directory/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D8%B9%D8%A8%D9%88%D8%AF-blu0po",
+  "sourceName": "Buy Egypt",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2096.png",
+  "logo_source_url": "https://www.facebook.com/abdulmaboudpharmacy/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2097,
+  "name": "صيدلية د. ريهام",
+  "address": "ش الحسين، المنصورة قسم 2",
+  "phones": [
+   "01092103050"
+  ],
+  "sourceUrl": "https://buy.com.eg/ar/directory/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D9%87-%D8%AF-%D8%B1%D9%8A%D9%87%D8%A7%D9%85-8ezs6l",
+  "sourceName": "Buy Egypt",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2098,
+  "name": "صيدلية الدكتور عبد المنعم الجديدة",
+  "address": "ش أحمد ماهر، المنصورة قسم 2",
+  "phones": [
+   "0502217517"
+  ],
+  "sourceUrl": "https://buy.com.eg/ar/directory/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-ujiqng",
+  "sourceName": "Buy Egypt",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2099,
+  "name": "Amad Soliman Pharmacy",
+  "address": "Talaat Harb St., Toril, in front of Farid El Masry Mosque, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2100,
+  "name": "Amer Pharmacies (El Gamily previously)",
+  "address": "1 Hussein Bey St., off El Sekka El Gadida St., beside Hussein Bey Mosque, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/amer.png",
+  "logo_source_url": "https://www.facebook.com/Amer.Pharmacies.EG/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2101,
+  "name": "Dr. Abdel Hamid Gomaa Pharmacy",
+  "address": "Saad Zaghloul St., Kolengil, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2101.png",
+  "logo_source_url": "https://www.facebook.com/drabdogomaa/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2102,
+  "name": "Dr. Adel Abdel Aziz Pharmacy",
+  "address": "Mogamaa El Mahakem St., beside El Wadi El Gadid Restaurant, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2102.png",
+  "logo_source_url": "https://www.facebook.com/people/Adel-pharmacy-%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9-%D8%B9%D8%A7%D8%AF%D9%84/61572175120906/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2103,
+  "name": "Dr. Ahmed El Awady Pharmacy",
+  "address": "4 El Shaikh Abdel Hamid El Shahawy St., off El Emam Mohamed Abdou St., Toril El Gadida, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2104,
+  "name": "Dr. Ahmed El Bahey Pharmacy",
+  "address": "1 El Teraa St., near Urban Defense Association, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2105,
+  "name": "Dr. Amira El Tarshouby Pharmacy",
+  "address": "Sabry Abou Alam St., off El Bahr St., Nour El Rahman Tower, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2106,
+  "name": "Dr. Awad El Sheikh Pharmacy",
+  "address": "1 Block 13 Rd. 10, El Salam City, near El Mona Markets, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "images/pharmacies/2106.png",
+  "logo_source_url": "https://www.facebook.com/AEpharmacy330/",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2107,
+  "name": "Dr. Hamed El Gohary Pharmacy",
+  "address": "El Galaa St., Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2108,
+  "name": "Dr. Ibrahim Nagy Pharmacy",
+  "address": "El Teraa St., El Adib Sq., Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2109,
+  "name": "Dr. Mohamed Abdallah Pharmacy",
+  "address": "El Galaa St., in front of Shagaret El Dor Preparatory School, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2110,
+  "name": "Dr. Mohamed El Sayed Sabry Pharmacy",
+  "address": "5 Ahmed El Zaky St., off El Mostashfa El Dawly St., Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2111,
+  "name": "Dr. Mohamed Hamada Pharmacy",
+  "address": "21 Abdel Salam Aref St., in front of Total gas station, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ },
+ {
+  "id": 2112,
+  "name": "Dr. Mohamed Mosaad Abdullah Pharmacy",
+  "address": "El Wehda St., off El Matafy St., El Ashgar District, Mansoura",
+  "phones": [],
+  "sourceUrl": "https://yellowpages.com.eg/en/category/el-mansoura-pharmacies/3134",
+  "sourceName": "Egypt Yellow Pages",
+  "checked": "2026-11-20",
+  "additionalSources": [],
+  "sharedPhones": [],
+  "phoneKind": "",
+  "logo_file": "",
+  "logo_source_url": "",
+  "logo_is_dark": false,
+  "logo_is_artwork": false
+ }
+]

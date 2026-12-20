@@ -1,0 +1,232 @@
+[
+ {
+  "category_key": "inflammation",
+  "name_ar": "مضادات الالتهاب",
+  "name_en": "Anti-inflammatory",
+  "product_count": 40,
+  "in_stock_count": 38,
+  "min_price": 4.5,
+  "max_price": 1650.0,
+  "products_with_image": 39
+ },
+ {
+  "category_key": "pain",
+  "name_ar": "مسكنات",
+  "name_en": "Pain relief",
+  "product_count": 33,
+  "in_stock_count": 33,
+  "min_price": 9.5,
+  "max_price": 340.0,
+  "products_with_image": 33
+ },
+ {
+  "category_key": "respiratory",
+  "name_ar": "الصدر والتنفس",
+  "name_en": "Respiratory",
+  "product_count": 49,
+  "in_stock_count": 35,
+  "min_price": 5.25,
+  "max_price": 5433.0,
+  "products_with_image": 45
+ },
+ {
+  "category_key": "dermatology",
+  "name_ar": "جلدية",
+  "name_en": "Dermatology",
+  "product_count": 50,
+  "in_stock_count": 34,
+  "min_price": 5.55,
+  "max_price": 800.0,
+  "products_with_image": 46
+ },
+ {
+  "category_key": "allergy",
+  "name_ar": "الحساسية",
+  "name_en": "Allergy",
+  "product_count": 50,
+  "in_stock_count": 50,
+  "min_price": 4.5,
+  "max_price": 160.0,
+  "products_with_image": 47
+ },
+ {
+  "category_key": "eye",
+  "name_ar": "قطرات وطب العيون",
+  "name_en": "Eye drops",
+  "product_count": 50,
+  "in_stock_count": 39,
+  "min_price": 3.1,
+  "max_price": 500.0,
+  "products_with_image": 41
+ },
+ {
+  "category_key": "cardio",
+  "name_ar": "القلب والأوعية",
+  "name_en": "Cardiovascular",
+  "product_count": 51,
+  "in_stock_count": 46,
+  "min_price": 6.35,
+  "max_price": 3559.0,
+  "products_with_image": 50
+ },
+ {
+  "category_key": "diabetes",
+  "name_ar": "باطنة · السكري",
+  "name_en": "Internal · diabetes",
+  "product_count": 50,
+  "in_stock_count": 47,
+  "min_price": 11.0,
+  "max_price": 13612.0,
+  "products_with_image": 49
+ },
+ {
+  "category_key": "digestive",
+  "name_ar": "باطنة · الجهاز الهضمي",
+  "name_en": "Internal · digestive",
+  "product_count": 53,
+  "in_stock_count": 45,
+  "min_price": 4.0,
+  "max_price": 200.0,
+  "products_with_image": 52
+ },
+ {
+  "category_key": "urinary",
+  "name_ar": "المسالك البولية",
+  "name_en": "Genitourinary",
+  "product_count": 49,
+  "in_stock_count": 44,
+  "min_price": 5.0,
+  "max_price": 498.0,
+  "products_with_image": 45
+ },
+ {
+  "category_key": "hormones",
+  "name_ar": "الهرمونات",
+  "name_en": "Hormonal agents",
+  "product_count": 50,
+  "in_stock_count": 31,
+  "min_price": 20.0,
+  "max_price": 6257.0,
+  "products_with_image": 47
+ },
+ {
+  "category_key": "bone",
+  "name_ar": "العظام",
+  "name_en": "Bone health",
+  "product_count": 20,
+  "in_stock_count": 18,
+  "min_price": 19.0,
+  "max_price": 6327.0,
+  "products_with_image": 19
+ },
+ {
+  "category_key": "neuro",
+  "name_ar": "الجهاز العصبي",
+  "name_en": "Nervous system",
+  "product_count": 42,
+  "in_stock_count": 37,
+  "min_price": 17.0,
+  "max_price": 890.0,
+  "products_with_image": 38
+ },
+ {
+  "category_key": "antibiotic",
+  "name_ar": "مضادات بكتيرية",
+  "name_en": "Antibacterials",
+  "product_count": 46,
+  "in_stock_count": 41,
+  "min_price": 4.5,
+  "max_price": 231.0,
+  "products_with_image": 45
+ },
+ {
+  "category_key": "antifungal",
+  "name_ar": "مضادات الفطريات",
+  "name_en": "Antifungals",
+  "product_count": 43,
+  "in_stock_count": 24,
+  "min_price": 5.5,
+  "max_price": 4183.0,
+  "products_with_image": 36
+ },
+ {
+  "category_key": "antiviral",
+  "name_ar": "مضادات الفيروسات",
+  "name_en": "Antivirals",
+  "product_count": 24,
+  "in_stock_count": 19,
+  "min_price": 23.0,
+  "max_price": 8000.0,
+  "products_with_image": 23
+ },
+ {
+  "category_key": "cold",
+  "name_ar": "البرد والإنفلونزا",
+  "name_en": "Cold & flu",
+  "product_count": 48,
+  "in_stock_count": 43,
+  "min_price": 3.5,
+  "max_price": 400.0,
+  "products_with_image": 44
+ },
+ {
+  "category_key": "cough",
+  "name_ar": "السعال",
+  "name_en": "Cough",
+  "product_count": 49,
+  "in_stock_count": 45,
+  "min_price": 3.9,
+  "max_price": 109.0,
+  "products_with_image": 42
+ },
+ {
+  "category_key": "oral",
+  "name_ar": "الأسنان والفم",
+  "name_en": "Dental & oral",
+  "product_count": 33,
+  "in_stock_count": 28,
+  "min_price": 3.5,
+  "max_price": 420.0,
+  "products_with_image": 24
+ },
+ {
+  "category_key": "acne",
+  "name_ar": "حب الشباب",
+  "name_en": "Acne care",
+  "product_count": 49,
+  "in_stock_count": 47,
+  "min_price": 45.0,
+  "max_price": 1590.0,
+  "products_with_image": 48
+ },
+ {
+  "category_key": "cream",
+  "name_ar": "كريمات البشرة",
+  "name_en": "Skin creams",
+  "product_count": 29,
+  "in_stock_count": 25,
+  "min_price": 70.0,
+  "max_price": 1199.0,
+  "products_with_image": 28
+ },
+ {
+  "category_key": "moisturizer",
+  "name_ar": "ترطيب البشرة",
+  "name_en": "Moisturizers",
+  "product_count": 20,
+  "in_stock_count": 19,
+  "min_price": 110.9,
+  "max_price": 1700.0,
+  "products_with_image": 20
+ },
+ {
+  "category_key": "hair",
+  "name_ar": "العناية بالشعر",
+  "name_en": "Hair care",
+  "product_count": 17,
+  "in_stock_count": 12,
+  "min_price": 36.9,
+  "max_price": 2400.0,
+  "products_with_image": 17
+ }
+]

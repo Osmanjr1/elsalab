@@ -1,0 +1,163 @@
+[
+ {
+  "area_id": 1,
+  "name_ar": "جديلة",
+  "name_en": "Gedila",
+  "lat": 31.0564287,
+  "lng": 31.4086517
+ },
+ {
+  "area_id": 2,
+  "name_ar": "كفر البدماص",
+  "name_en": "Kafr El Badamas",
+  "lat": 31.0480129,
+  "lng": 31.3974015
+ },
+ {
+  "area_id": 3,
+  "name_ar": "عزبة عقل",
+  "name_en": "Ezbet Aql",
+  "lat": 31.0410306,
+  "lng": 31.3881144
+ },
+ {
+  "area_id": 4,
+  "name_ar": "عزبة الشال",
+  "name_en": "Ezbet El Shal",
+  "lat": 31.0399999,
+  "lng": 31.3984705
+ },
+ {
+  "area_id": 5,
+  "name_ar": "مدينة السلام",
+  "name_en": "El Salam City",
+  "lat": 31.0367025,
+  "lng": 31.3891817
+ },
+ {
+  "area_id": 6,
+  "name_ar": "شارع الجلاء",
+  "name_en": "El Galaa St",
+  "lat": 31.0388888,
+  "lng": 31.3720472
+ },
+ {
+  "area_id": 7,
+  "name_ar": "الحسينية",
+  "name_en": "El Hosayniya",
+  "lat": 31.0448269,
+  "lng": 31.3864911
+ },
+ {
+  "area_id": 8,
+  "name_ar": "مدينة الزهراء",
+  "name_en": "El Zahraa City",
+  "lat": 31.0394891,
+  "lng": 31.3606562
+ },
+ {
+  "area_id": 9,
+  "name_ar": "سامية الجمل",
+  "name_en": "Samia El Gamal",
+  "lat": 31.0307912,
+  "lng": 31.3677033
+ },
+ {
+  "area_id": 10,
+  "name_ar": "مدينة الفردوس · المجزر",
+  "name_en": "El Ferdous City · El Magzar",
+  "lat": 31.0203738,
+  "lng": 31.3756043
+ },
+ {
+  "area_id": 11,
+  "name_ar": "شارع الجيش",
+  "name_en": "El Gaish St",
+  "lat": 31.0360303,
+  "lng": 31.3942274
+ },
+ {
+  "area_id": 12,
+  "name_ar": "شارع الترعة · الخلفاء الراشدين",
+  "name_en": "El Teraa · El Kholafaa El Rashideen St",
+  "lat": 31.033926,
+  "lng": 31.3682224
+ },
+ {
+  "area_id": 13,
+  "name_ar": "شارع عبد السلام عارف",
+  "name_en": "Abdel Salam Aref St",
+  "lat": 31.0343902,
+  "lng": 31.3868776
+ },
+ {
+  "area_id": 14,
+  "name_ar": "قولنجيل · مكتب البريد",
+  "name_en": "Qolongeel · Post office",
+  "lat": 31.0698132,
+  "lng": 31.4128639
+ },
+ {
+  "area_id": 15,
+  "name_ar": "المختلط",
+  "name_en": "El Mokhtalat",
+  "lat": 31.0503536,
+  "lng": 31.3929607
+ },
+ {
+  "area_id": 16,
+  "name_ar": "الحوار · محيط النادي",
+  "name_en": "El Hawar · Club area",
+  "lat": 31.0467782,
+  "lng": 31.361119
+ },
+ {
+  "area_id": 17,
+  "name_ar": "الناصرية · محيط النادي",
+  "name_en": "El Nasriya · Club area",
+  "lat": 31.049742,
+  "lng": 31.398885
+ },
+ {
+  "area_id": 18,
+  "name_ar": "تقسيم السمنودي",
+  "name_en": "El Samanoudi",
+  "lat": 31.0372736,
+  "lng": 31.3639482
+ },
+ {
+  "area_id": 19,
+  "name_ar": "تقسيم بشطمير",
+  "name_en": "Beshtameer",
+  "lat": 31.0213296,
+  "lng": 31.3604465
+ },
+ {
+  "area_id": 20,
+  "name_ar": "تقسيم 6 أكتوبر · محيط المسجد",
+  "name_en": "6 October · Mosque area",
+  "lat": 31.0337986,
+  "lng": 31.3652588
+ },
+ {
+  "area_id": 21,
+  "name_ar": "شارع البحر الصغير",
+  "name_en": "El Bahr El Sagheer St",
+  "lat": 31.0310997,
+  "lng": 31.3995214
+ },
+ {
+  "area_id": 22,
+  "name_ar": "شارع كلية الآداب",
+  "name_en": "Faculty of Arts St",
+  "lat": 31.0381149,
+  "lng": 31.3669315
+ },
+ {
+  "area_id": 23,
+  "name_ar": "شارع أحمد ماهر",
+  "name_en": "Ahmed Maher St",
+  "lat": 31.0324526,
+  "lng": 31.3631731
+ }
+]

@@ -1,0 +1,1276 @@
+[
+ {
+  "pharmacy_id": 1,
+  "position": 1,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 1,
+  "position": 2,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 1,
+  "position": 3,
+  "phone": "01205189888",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2,
+  "position": 1,
+  "phone": "16409",
+  "is_shared_line": true,
+  "source_url": "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+ },
+ {
+  "pharmacy_id": 2,
+  "position": 2,
+  "phone": "0502336233",
+  "is_shared_line": true,
+  "source_url": "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+ },
+ {
+  "pharmacy_id": 2,
+  "position": 3,
+  "phone": "0502335233",
+  "is_shared_line": true,
+  "source_url": "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+ },
+ {
+  "pharmacy_id": 3,
+  "position": 1,
+  "phone": "19600",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 4,
+  "position": 1,
+  "phone": "19600",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-ezaby-pharmacies-99370/branches/mansoura-19794"
+ },
+ {
+  "pharmacy_id": 4,
+  "position": 2,
+  "phone": "01112319600",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-ezaby-pharmacies-99370/branches/mansoura-19794"
+ },
+ {
+  "pharmacy_id": 4,
+  "position": 3,
+  "phone": "01096268131",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-ezaby-pharmacies-99370/branches/mansoura-19794"
+ },
+ {
+  "pharmacy_id": 200,
+  "position": 1,
+  "phone": "0502346060",
+  "is_shared_line": true,
+  "source_url": "https://hotlines.tel/branches/area/El%20mansoura/989"
+ },
+ {
+  "pharmacy_id": 202,
+  "position": 1,
+  "phone": "0502260407",
+  "is_shared_line": false,
+  "source_url": "https://hotlines.tel/branches/area/El%20mansoura/989"
+ },
+ {
+  "pharmacy_id": 203,
+  "position": 1,
+  "phone": "01060074411",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-rahma-pharmacy-671681/branches/el-mansoura-671681"
+ },
+ {
+  "pharmacy_id": 203,
+  "position": 2,
+  "phone": "0502240965",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-rahma-pharmacy-671681/branches/el-mansoura-671681"
+ },
+ {
+  "pharmacy_id": 204,
+  "position": 1,
+  "phone": "01101012342",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-embaby-pharmacy-184508/branches/27573"
+ },
+ {
+  "pharmacy_id": 204,
+  "position": 2,
+  "phone": "0502215448",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-embaby-pharmacy-184508/branches/27573"
+ },
+ {
+  "pharmacy_id": 204,
+  "position": 3,
+  "phone": "0502227811",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-embaby-pharmacy-184508/branches/27573"
+ },
+ {
+  "pharmacy_id": 204,
+  "position": 4,
+  "phone": "0502227800",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-embaby-pharmacy-184508/branches/27573"
+ },
+ {
+  "pharmacy_id": 205,
+  "position": 1,
+  "phone": "0502203030",
+  "is_shared_line": false,
+  "source_url": "https://www.pharmatop1.com/mansoura-pharmacies/"
+ },
+ {
+  "pharmacy_id": 205,
+  "position": 2,
+  "phone": "0502203333",
+  "is_shared_line": false,
+  "source_url": "https://www.pharmatop1.com/mansoura-pharmacies/"
+ },
+ {
+  "pharmacy_id": 205,
+  "position": 3,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": "https://www.pharmatop1.com/mansoura-pharmacies/"
+ },
+ {
+  "pharmacy_id": 205,
+  "position": 4,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": "https://www.pharmatop1.com/mansoura-pharmacies/"
+ },
+ {
+  "pharmacy_id": 205,
+  "position": 5,
+  "phone": "01205189888",
+  "is_shared_line": true,
+  "source_url": "https://www.pharmatop1.com/mansoura-pharmacies/"
+ },
+ {
+  "pharmacy_id": 206,
+  "position": 1,
+  "phone": "0502333333",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-bastawisy-pharmacy-178964/branches/el-mansoura-178964"
+ },
+ {
+  "pharmacy_id": 206,
+  "position": 2,
+  "phone": "0502364748",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-bastawisy-pharmacy-178964/branches/el-mansoura-178964"
+ },
+ {
+  "pharmacy_id": 206,
+  "position": 3,
+  "phone": "01017080572",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-bastawisy-pharmacy-178964/branches/el-mansoura-178964"
+ },
+ {
+  "pharmacy_id": 207,
+  "position": 1,
+  "phone": "19110",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/misr-pharmacies-95079/branches/mansoura-654331"
+ },
+ {
+  "pharmacy_id": 207,
+  "position": 2,
+  "phone": "01012244226",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/misr-pharmacies-95079/branches/mansoura-654331"
+ },
+ {
+  "pharmacy_id": 207,
+  "position": 3,
+  "phone": "01034419110",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/misr-pharmacies-95079/branches/mansoura-654331"
+ },
+ {
+  "pharmacy_id": 208,
+  "position": 1,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-142036"
+ },
+ {
+  "pharmacy_id": 208,
+  "position": 2,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-142036"
+ },
+ {
+  "pharmacy_id": 208,
+  "position": 3,
+  "phone": "01205189888",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-142036"
+ },
+ {
+  "pharmacy_id": 208,
+  "position": 4,
+  "phone": "0502200121",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-142036"
+ },
+ {
+  "pharmacy_id": 208,
+  "position": 5,
+  "phone": "0502200070",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/el-gomhoureya-st-mansoura-dakahlia-142036"
+ },
+ {
+  "pharmacy_id": 211,
+  "position": 1,
+  "phone": "19600",
+  "is_shared_line": true,
+  "source_url": "https://hotlines.tel/branch/72727"
+ },
+ {
+  "pharmacy_id": 215,
+  "position": 1,
+  "phone": "19600",
+  "is_shared_line": true,
+  "source_url": "https://hotlines.tel/branch/72725"
+ },
+ {
+  "pharmacy_id": 224,
+  "position": 1,
+  "phone": "16409",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241"
+ },
+ {
+  "pharmacy_id": 224,
+  "position": 2,
+  "phone": "0502202535",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241"
+ },
+ {
+  "pharmacy_id": 224,
+  "position": 3,
+  "phone": "0502336233",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241"
+ },
+ {
+  "pharmacy_id": 224,
+  "position": 4,
+  "phone": "0502335233",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241"
+ },
+ {
+  "pharmacy_id": 224,
+  "position": 5,
+  "phone": "0502300333",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241"
+ },
+ {
+  "pharmacy_id": 224,
+  "position": 6,
+  "phone": "0502304443",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241"
+ },
+ {
+  "pharmacy_id": 224,
+  "position": 7,
+  "phone": "01000087932",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/sally-pharmacies-263734/branches/el-gomhoureya-st-mansoura-dakahlia-694241"
+ },
+ {
+  "pharmacy_id": 226,
+  "position": 1,
+  "phone": "0502217446",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-gaeidy-pharmacy-184732/branches/el-mansoura-184732"
+ },
+ {
+  "pharmacy_id": 226,
+  "position": 2,
+  "phone": "01000397476",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-gaeidy-pharmacy-184732/branches/el-mansoura-184732"
+ },
+ {
+  "pharmacy_id": 227,
+  "position": 1,
+  "phone": "0502217434",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/el-gamaa-el-gadeda-pharmacy-184726/branches/el-mansoura-184726"
+ },
+ {
+  "pharmacy_id": 229,
+  "position": 1,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/suez-canal-st-mansoura-dakahlia-694304"
+ },
+ {
+  "pharmacy_id": 229,
+  "position": 2,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/suez-canal-st-mansoura-dakahlia-694304"
+ },
+ {
+  "pharmacy_id": 229,
+  "position": 3,
+  "phone": "01205189888",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/suez-canal-st-mansoura-dakahlia-694304"
+ },
+ {
+  "pharmacy_id": 230,
+  "position": 1,
+  "phone": "0502281777",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/khalefa-pharmacies-545988/branches/el-mansoura-545988"
+ },
+ {
+  "pharmacy_id": 230,
+  "position": 2,
+  "phone": "19045",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/khalefa-pharmacies-545988/branches/el-mansoura-545988"
+ },
+ {
+  "pharmacy_id": 230,
+  "position": 3,
+  "phone": "0502201074",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/khalefa-pharmacies-545988/branches/el-mansoura-545988"
+ },
+ {
+  "pharmacy_id": 230,
+  "position": 4,
+  "phone": "01013326661",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/khalefa-pharmacies-545988/branches/el-mansoura-545988"
+ },
+ {
+  "pharmacy_id": 230,
+  "position": 5,
+  "phone": "01555559170",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/khalefa-pharmacies-545988/branches/el-mansoura-545988"
+ },
+ {
+  "pharmacy_id": 233,
+  "position": 1,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/al-abdellatif-altarshouby-pharmacy-19786"
+ },
+ {
+  "pharmacy_id": 233,
+  "position": 2,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/al-abdellatif-altarshouby-pharmacy-19786"
+ },
+ {
+  "pharmacy_id": 233,
+  "position": 3,
+  "phone": "01205189888",
+  "is_shared_line": true,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/al-abdellatif-altarshouby-pharmacy-19786"
+ },
+ {
+  "pharmacy_id": 233,
+  "position": 4,
+  "phone": "0502303044",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/al-abdellatif-altarshouby-pharmacy-19786"
+ },
+ {
+  "pharmacy_id": 233,
+  "position": 5,
+  "phone": "0502303533",
+  "is_shared_line": false,
+  "source_url": "https://www.dawaagate.com/pharmacy/al-abdel-latif-al-tarshouby-pharmacy-232819/branches/al-abdellatif-altarshouby-pharmacy-19786"
+ },
+ {
+  "pharmacy_id": 300,
+  "position": 1,
+  "phone": "0502316470",
+  "is_shared_line": false,
+  "source_url": "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+ },
+ {
+  "pharmacy_id": 300,
+  "position": 2,
+  "phone": "01022770807",
+  "is_shared_line": false,
+  "source_url": "https://dalil140.com/category/ar/pharmacies/el-dakahleya"
+ },
+ {
+  "pharmacy_id": 2034,
+  "position": 1,
+  "phone": "0502230281",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2034,
+  "position": 2,
+  "phone": "01282532534",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2036,
+  "position": 1,
+  "phone": "0502222802",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2037,
+  "position": 1,
+  "phone": "16409",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2037,
+  "position": 2,
+  "phone": "0502336233",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2037,
+  "position": 3,
+  "phone": "0502335233",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2037,
+  "position": 4,
+  "phone": "0502300333",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2037,
+  "position": 5,
+  "phone": "0502304443",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2037,
+  "position": 6,
+  "phone": "01000087932",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2038,
+  "position": 1,
+  "phone": "16409",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2038,
+  "position": 2,
+  "phone": "0502336233",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2038,
+  "position": 3,
+  "phone": "0502335233",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2038,
+  "position": 4,
+  "phone": "0502300333",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2038,
+  "position": 5,
+  "phone": "0502304443",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2039,
+  "position": 1,
+  "phone": "16409",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2039,
+  "position": 2,
+  "phone": "0502336233",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2039,
+  "position": 3,
+  "phone": "0502335233",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2040,
+  "position": 1,
+  "phone": "01091354000",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2040,
+  "position": 2,
+  "phone": "16409",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2042,
+  "position": 1,
+  "phone": "0502215448",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2042,
+  "position": 2,
+  "phone": "01101012342",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2042,
+  "position": 3,
+  "phone": "0502227811",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2042,
+  "position": 4,
+  "phone": "0502227800",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2043,
+  "position": 1,
+  "phone": "0502215448",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2043,
+  "position": 2,
+  "phone": "01101012342",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2044,
+  "position": 1,
+  "phone": "0502259782",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2045,
+  "position": 1,
+  "phone": "0502333393",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2045,
+  "position": 2,
+  "phone": "0502313366",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2045,
+  "position": 3,
+  "phone": "0502317777",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2045,
+  "position": 4,
+  "phone": "01095977070",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2046,
+  "position": 1,
+  "phone": "0502218687",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2046,
+  "position": 2,
+  "phone": "01003953882",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2047,
+  "position": 1,
+  "phone": "0502313067",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2048,
+  "position": 1,
+  "phone": "0502243972",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2049,
+  "position": 1,
+  "phone": "0502222190",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2049,
+  "position": 2,
+  "phone": "01155304144",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2050,
+  "position": 1,
+  "phone": "0502267036",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2051,
+  "position": 1,
+  "phone": "0502221211",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2051,
+  "position": 2,
+  "phone": "01002772758",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2052,
+  "position": 1,
+  "phone": "16130",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2052,
+  "position": 2,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2052,
+  "position": 3,
+  "phone": "0502365550",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2052,
+  "position": 4,
+  "phone": "01050416130",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2052,
+  "position": 5,
+  "phone": "01016130400",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2052,
+  "position": 6,
+  "phone": "0502346060",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2052,
+  "position": 7,
+  "phone": "0502544399",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2053,
+  "position": 1,
+  "phone": "0502339080",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2053,
+  "position": 2,
+  "phone": "16130",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2054,
+  "position": 1,
+  "phone": "16130",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2054,
+  "position": 2,
+  "phone": "0502365550",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2055,
+  "position": 1,
+  "phone": "01016130530",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2055,
+  "position": 2,
+  "phone": "01016130200",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2055,
+  "position": 3,
+  "phone": "16130",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2057,
+  "position": 1,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2057,
+  "position": 2,
+  "phone": "0502222142",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2057,
+  "position": 3,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2058,
+  "position": 1,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2058,
+  "position": 2,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2059,
+  "position": 1,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2059,
+  "position": 2,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2059,
+  "position": 3,
+  "phone": "0502390420",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2059,
+  "position": 4,
+  "phone": "0502222142",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2060,
+  "position": 1,
+  "phone": "19121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2060,
+  "position": 2,
+  "phone": "01210019121",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2061,
+  "position": 1,
+  "phone": "0502346060",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2061,
+  "position": 2,
+  "phone": "0502242146",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2062,
+  "position": 1,
+  "phone": "0502399815",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2062,
+  "position": 2,
+  "phone": "0502214445",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2063,
+  "position": 1,
+  "phone": "0502101800",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2063,
+  "position": 2,
+  "phone": "0502101900",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2064,
+  "position": 1,
+  "phone": "0502214040",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2065,
+  "position": 1,
+  "phone": "0502105333",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2065,
+  "position": 2,
+  "phone": "0502105222",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2066,
+  "position": 1,
+  "phone": "0502214948",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2066,
+  "position": 2,
+  "phone": "0502375500",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2067,
+  "position": 1,
+  "phone": "0502334473",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2067,
+  "position": 2,
+  "phone": "01091447009",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2068,
+  "position": 1,
+  "phone": "0502241616",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2069,
+  "position": 1,
+  "phone": "0502507586",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2069,
+  "position": 2,
+  "phone": "01060732062",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2070,
+  "position": 1,
+  "phone": "0502315673",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2071,
+  "position": 1,
+  "phone": "0502507070",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2071,
+  "position": 2,
+  "phone": "0502506080",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2071,
+  "position": 3,
+  "phone": "01000062856",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2072,
+  "position": 1,
+  "phone": "0502310583",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2072,
+  "position": 2,
+  "phone": "01226838529",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2073,
+  "position": 1,
+  "phone": "0502202259",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2073,
+  "position": 2,
+  "phone": "0502200199",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2073,
+  "position": 3,
+  "phone": "01112779564",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2074,
+  "position": 1,
+  "phone": "0502219268",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2075,
+  "position": 1,
+  "phone": "0502245728",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2075,
+  "position": 2,
+  "phone": "01029480001",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2075,
+  "position": 3,
+  "phone": "01150955599",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2075,
+  "position": 4,
+  "phone": "01006000767",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2076,
+  "position": 1,
+  "phone": "0502217300",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2076,
+  "position": 2,
+  "phone": "01222778014",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2076,
+  "position": 3,
+  "phone": "01019965747",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2077,
+  "position": 1,
+  "phone": "19011",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2078,
+  "position": 1,
+  "phone": "19011",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2079,
+  "position": 1,
+  "phone": "19011",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2080,
+  "position": 1,
+  "phone": "19011",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2082,
+  "position": 1,
+  "phone": "19600",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2082,
+  "position": 2,
+  "phone": "0502375246",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2082,
+  "position": 3,
+  "phone": "0502375247",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2083,
+  "position": 1,
+  "phone": "19600",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2083,
+  "position": 2,
+  "phone": "0502342185",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2083,
+  "position": 3,
+  "phone": "0502343628",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2084,
+  "position": 1,
+  "phone": "19600",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2085,
+  "position": 1,
+  "phone": "0502202611",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2086,
+  "position": 1,
+  "phone": "0502316506",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2087,
+  "position": 1,
+  "phone": "0502352500",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2088,
+  "position": 1,
+  "phone": "0502227266",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2090,
+  "position": 1,
+  "phone": "16017",
+  "is_shared_line": true,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2091,
+  "position": 1,
+  "phone": "0502310678",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2091,
+  "position": 2,
+  "phone": "01069988559",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2092,
+  "position": 1,
+  "phone": "0502258200",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2092,
+  "position": 2,
+  "phone": "0502246066",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2095,
+  "position": 1,
+  "phone": "0502202500",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2096,
+  "position": 1,
+  "phone": "0502169606",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2097,
+  "position": 1,
+  "phone": "01092103050",
+  "is_shared_line": false,
+  "source_url": ""
+ },
+ {
+  "pharmacy_id": 2098,
+  "position": 1,
+  "phone": "0502217517",
+  "is_shared_line": false,
+  "source_url": ""
+ }
+]

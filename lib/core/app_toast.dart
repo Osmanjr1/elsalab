@@ -10,7 +10,9 @@ final GlobalKey<NavigatorState> appNavigatorKey = GlobalKey<NavigatorState>();
 class AppToast {
   AppToast._();
 
-  static final ValueNotifier<_ToastData?> _current = ValueNotifier<_ToastData?>(null);
+  static final ValueNotifier<_ToastData?> _current = ValueNotifier<_ToastData?>(
+    null,
+  );
   static int _seq = 0;
 
   static void show(String message) {
@@ -121,8 +123,10 @@ class _ToastViewState extends State<_ToastView>
             child: Material(
               type: MaterialType.transparency,
               child: Container(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 18,
+                  vertical: 12,
+                ),
                 decoration: BoxDecoration(
                   color: AppColors.ink,
                   borderRadius: BorderRadius.circular(14),

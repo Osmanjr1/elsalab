@@ -1,53 +1,92 @@
-import 'package:flutter/material.dart';
+import 'dart:convert';
+
+import 'package:flutter/services.dart';
 
 import 'models.dart';
 
-/// داتا ثابتة للعرض فقط (مفيش API).
+/// مصدر الداتا الحالي هو ملفات الموقع المرفقة، وليس اتصالاً حياً بالـ API.
+/// نقطة واحدة للتحميل؛ يمكن استبدالها لاحقاً بمصدر Remote.
+class LocalCatalog {
+  LocalCatalog._(
+    this.categories,
+    this.products,
+    this.pharmacies,
+    this.hospitals,
+    this.verifiedMedicines,
+    this.emergencyNumbers,
+  ) : productsById = Map.unmodifiable({for (final p in products) p.id: p}),
+      categoriesById = Map.unmodifiable({for (final c in categories) c.id: c});
+
+  final List<Category> categories;
+  final List<Product> products;
+  final List<Pharmacy> pharmacies;
+  final List<Map<String, dynamic>> hospitals,
+      verifiedMedicines,
+      emergencyNumbers;
+  final Map<int, Product> productsById;
+  final Map<String, Category> categoriesById;
+  Future<Map<int, ProductDetail>>? _details;
+
+  static const all = Category(
+    id: 'all',
+    name: 'الكل',
+    nameEn: 'All',
+    kind: ArtKind.all,
+    bg: Color(0xFFDFF1FC),
+    fg: Color(0xFF0B7BC0),
+  );
+
+  static Future<List<Map<String, dynamic>>> _read(String file) async {
+    final raw = await rootBundle.loadString('assets/catalog/json/$file.json');
+    return (jsonDecode(raw) as List).cast<Map<String, dynamic>>();
+  }
+
+  static Future<LocalCatalog> load() async {
+    final rows = await Future.wait([
+      _read('categories'),
+      _read('products'),
+      _read('pharmacies'),
+      _read('hospitals'),
+      _read('verified_medicines'),
+      _read('emergency_numbers'),
+    ]);
+    final categories = [all, ...rows[0].map(Category.fromJson)];
+    final byId = {for (final c in categories) c.id: c};
+    final products = rows[1]
+        .map((json) => Product.fromJson(json, byId[json['catKey']] ?? all))
+        .toList();
+    return LocalCatalog._(
+      List.unmodifiable(categories),
+      List.unmodifiable(products),
+      List.unmodifiable(rows[2].map(Pharmacy.fromJson)),
+      List.unmodifiable(rows[3]),
+      List.unmodifiable(rows[4]),
+      List.unmodifiable(rows[5]),
+    );
+  }
+
+  Category categoryById(String id) => categoriesById[id] ?? all;
+  int countIn(String id) => id == 'all'
+      ? products.length
+      : products.where((p) => p.catId == id).length;
+  Future<Map<int, ProductDetail>> _loadDetails() async => {
+    for (final row in await _read('product_details'))
+      (row['source_id'] as num).toInt(): ProductDetail.fromJson(row),
+  };
+  Future<ProductDetail?> detailFor(int sourceId) async {
+    try {
+      return (await (_details ??= _loadDetails()))[sourceId];
+    } catch (_) {
+      _details = null;
+      rethrow;
+    }
+  }
+}
+
 class StaticData {
   StaticData._();
-
-  static const String userName = 'أيمن عثمان';
-  static const String deliveryAddress = 'مدينة نصر، القاهرة';
-
-  static const Color _blueBg = Color(0xFFE3F2FD);
-  static const Color _blueFg = Color(0xFF0B7BC0);
-  static const Color _orangeBg = Color(0xFFFFF3E0);
-  static const Color _orangeFg = Color(0xFFE07B1F);
-  static const Color _greenBg = Color(0xFFE6F6EC);
-  static const Color _greenFg = Color(0xFF2E9254);
-  static const Color _purpleBg = Color(0xFFEEEAFB);
-  static const Color _purpleFg = Color(0xFF6A4FC8);
-  static const Color _pinkBg = Color(0xFFFDE8F0);
-  static const Color _pinkFg = Color(0xFFD0457A);
-
-  static const List<Category> categories = [
-    Category(id: 'all', name: 'الكل', kind: ArtKind.all, bg: Color(0xFFDFF1FC), fg: _blueFg),
-    Category(id: 'meds', name: 'الأدوية', kind: ArtKind.box, bg: _blueBg, fg: _blueFg),
-    Category(id: 'vit', name: 'فيتامينات ومكملات', kind: ArtKind.bottle, bg: _orangeBg, fg: _orangeFg),
-    Category(id: 'skin', name: 'العناية بالبشرة', kind: ArtKind.tube, bg: _greenBg, fg: _greenFg),
-    Category(id: 'baby', name: 'الأم والطفل', kind: ArtKind.baby, bg: _pinkBg, fg: _pinkFg),
-    Category(id: 'devices', name: 'أجهزة طبية', kind: ArtKind.device, bg: _purpleBg, fg: _purpleFg),
-  ];
-
-  static const List<Product> products = [
-    Product(id: 1, name: 'باراسيتامول 500 مجم', sub: 'شريط 20 قرص', price: 35, catId: 'meds', kind: ArtKind.box, bg: _blueBg, fg: _blueFg),
-    Product(id: 2, name: 'فيتامين سي 1000 مجم', sub: '30 قرص فوار', price: 120, catId: 'vit', kind: ArtKind.bottle, bg: _orangeBg, fg: _orangeFg),
-    Product(id: 3, name: 'كريم مرطب للبشرة الجافة', sub: 'أنبوب 100 مل', price: 185, catId: 'skin', kind: ArtKind.tube, bg: _greenBg, fg: _greenFg),
-    Product(id: 4, name: 'جهاز قياس الضغط الرقمي', sub: 'للذراع', price: 950, catId: 'devices', kind: ArtKind.device, bg: _purpleBg, fg: _purpleFg),
-    Product(id: 5, name: 'شراب كحة للأطفال', sub: 'زجاجة 120 مل', price: 48, catId: 'baby', kind: ArtKind.bottle, bg: _pinkBg, fg: _pinkFg),
-    Product(id: 6, name: 'زنك + فيتامين د3', sub: '30 كبسولة', price: 140, catId: 'vit', kind: ArtKind.box, bg: _orangeBg, fg: _orangeFg),
-    Product(id: 7, name: 'واقي شمس SPF 50', sub: 'أنبوب 50 مل', price: 230, catId: 'skin', kind: ArtKind.tube, bg: _greenBg, fg: _greenFg),
-    Product(id: 8, name: 'ميزان حرارة رقمي', sub: 'قياس سريع', price: 160, catId: 'devices', kind: ArtKind.device, bg: _purpleBg, fg: _purpleFg),
-    Product(id: 9, name: 'أقراص برد وزكام', sub: 'شريط 10 أقراص', price: 42, catId: 'meds', kind: ArtKind.box, bg: _blueBg, fg: _blueFg),
-    Product(id: 10, name: 'كريم حفاضات للأطفال', sub: 'أنبوب 75 مل', price: 95, catId: 'baby', kind: ArtKind.tube, bg: _pinkBg, fg: _pinkFg),
-  ];
-
-  static Category categoryById(String id) =>
-      categories.firstWhere((c) => c.id == id, orElse: () => categories.first);
-
-  static int countIn(String catId) => catId == 'all'
-      ? products.length
-      : products.where((p) => p.catId == catId).length;
-
-  static String money(int n) => '$n ج.م';
+  static String money(num n) {
+    final fixed = n.toStringAsFixed(2).replaceFirst(RegExp(r'\.?0+$'), '');
+    return '$fixed ج.م';
+  }
 }

@@ -30,8 +30,7 @@ class _SplashScreenState extends State<SplashScreen>
     _ticker = createTicker((elapsed) {
       setState(() => _t = elapsed.inMicroseconds / 1e6);
       if (_t >= _autoNext) _goNext();
-    })
-      ..start();
+    })..start();
   }
 
   void _goNext() {
@@ -244,8 +243,16 @@ class _SplashScreenState extends State<SplashScreen>
       body: Stack(
         fit: StackFit.expand,
         children: [
-          const Positioned(top: -190, right: -150, child: Blob(size: 440, color: Color(0xFFD3ECFB))),
-          const Positioned(bottom: -130, left: -130, child: Blob(size: 320, color: Color(0xFFD9EFFC))),
+          const Positioned(
+            top: -190,
+            right: -150,
+            child: Blob(size: 440, color: Color(0xFFD3ECFB)),
+          ),
+          const Positioned(
+            bottom: -130,
+            left: -130,
+            child: Blob(size: 320, color: Color(0xFFD9EFFC)),
+          ),
 
           Center(
             child: SingleChildScrollView(
@@ -266,7 +273,11 @@ class _SplashScreenState extends State<SplashScreen>
                       offset: Offset(0, 18 * (1 - title)),
                       child: const Text(
                         'صيدلية السلاب',
-                        style: TextStyle(fontSize: 34, fontWeight: FontWeight.w700, color: AppColors.ink),
+                        style: TextStyle(
+                          fontSize: 34,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.ink,
+                        ),
                       ),
                     ),
                   ),
@@ -313,7 +324,10 @@ class _SplashScreenState extends State<SplashScreen>
                   ),
                 ),
                 const SizedBox(height: 10),
-                const Text('جاري التحميل…', style: TextStyle(fontSize: 13, color: AppColors.sub)),
+                const Text(
+                  'جاري التحميل…',
+                  style: TextStyle(fontSize: 13, color: AppColors.sub),
+                ),
               ],
             ),
           ),
@@ -326,7 +340,10 @@ class _SplashScreenState extends State<SplashScreen>
               onTap: _goNext,
               child: Container(
                 constraints: const BoxConstraints(minHeight: 44),
-                padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 18,
+                  vertical: 10,
+                ),
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   color: Colors.white,
@@ -341,7 +358,11 @@ class _SplashScreenState extends State<SplashScreen>
                 ),
                 child: const Text(
                   'تخطي',
-                  style: TextStyle(color: AppColors.primary, fontSize: 14, fontWeight: FontWeight.w500),
+                  style: TextStyle(
+                    color: AppColors.primary,
+                    fontSize: 14,
+                    fontWeight: FontWeight.w500,
+                  ),
                 ),
               ),
             ),

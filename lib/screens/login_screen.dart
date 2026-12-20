@@ -76,7 +76,13 @@ class _LoginScreenState extends State<LoginScreen> {
         child: SingleChildScrollView(
           child: Stack(
             children: [
-              const Positioned(top: 0, left: 0, right: 0, height: 270, child: _Header()),
+              const Positioned(
+                top: 0,
+                left: 0,
+                right: 0,
+                height: 270,
+                child: _Header(),
+              ),
               Padding(
                 padding: const EdgeInsets.only(top: 226),
                 child: Column(
@@ -115,7 +121,10 @@ class _LoginScreenState extends State<LoginScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const Text('تسجيل الدخول', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700)),
+          const Text(
+            'تسجيل الدخول',
+            style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700),
+          ),
           const SizedBox(height: 6),
           const Text(
             'أهلاً بيك تاني، ادخل بياناتك وكمّل طلبك',
@@ -147,7 +156,9 @@ class _LoginScreenState extends State<LoginScreen> {
               onPressed: () => setState(() => _showPw = !_showPw),
               tooltip: _showPw ? 'إخفاء كلمة المرور' : 'إظهار كلمة المرور',
               icon: Icon(
-                _showPw ? Icons.visibility_off_outlined : Icons.visibility_outlined,
+                _showPw
+                    ? Icons.visibility_off_outlined
+                    : Icons.visibility_outlined,
                 size: 20,
                 color: _showPw ? AppColors.primary : AppColors.muted2,
               ),
@@ -168,13 +179,18 @@ class _LoginScreenState extends State<LoginScreen> {
                         height: 22,
                         child: Checkbox(
                           value: _remember,
-                          onChanged: (v) => setState(() => _remember = v ?? false),
-                          materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                          onChanged: (v) =>
+                              setState(() => _remember = v ?? false),
+                          materialTapTargetSize:
+                              MaterialTapTargetSize.shrinkWrap,
                           visualDensity: VisualDensity.compact,
                         ),
                       ),
                       const SizedBox(width: 8),
-                      const Text('تذكرني', style: TextStyle(fontSize: 14, color: AppColors.ink2)),
+                      const Text(
+                        'تذكرني',
+                        style: TextStyle(fontSize: 14, color: AppColors.ink2),
+                      ),
                     ],
                   ),
                 ),
@@ -196,19 +212,29 @@ class _LoginScreenState extends State<LoginScreen> {
                     child: EntryAnimation(
                       duration: const Duration(milliseconds: 300),
                       child: Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 14,
+                          vertical: 12,
+                        ),
                         decoration: BoxDecoration(
                           color: AppColors.errorBg,
                           borderRadius: BorderRadius.circular(14),
                         ),
                         child: Row(
                           children: [
-                            const Icon(Icons.error_outline_rounded, size: 18, color: AppColors.errorFg),
+                            const Icon(
+                              Icons.error_outline_rounded,
+                              size: 18,
+                              color: AppColors.errorFg,
+                            ),
                             const SizedBox(width: 8),
                             Expanded(
                               child: Text(
                                 _err,
-                                style: const TextStyle(fontSize: 14, color: AppColors.errorFg),
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  color: AppColors.errorFg,
+                                ),
                               ),
                             ),
                           ],
@@ -229,7 +255,10 @@ class _LoginScreenState extends State<LoginScreen> {
               Expanded(child: Divider(color: Color(0xFFE1ECF4), height: 1)),
               Padding(
                 padding: EdgeInsets.symmetric(horizontal: 12),
-                child: Text('أو', style: TextStyle(fontSize: 13, color: AppColors.muted)),
+                child: Text(
+                  'أو',
+                  style: TextStyle(fontSize: 13, color: AppColors.muted),
+                ),
               ),
               Expanded(child: Divider(color: Color(0xFFE1ECF4), height: 1)),
             ],
@@ -247,7 +276,11 @@ class _LoginScreenState extends State<LoginScreen> {
               ),
               child: const Text(
                 'الدخول كزائر',
-                style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500, color: AppColors.primary),
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w500,
+                  color: AppColors.primary,
+                ),
               ),
             ),
           ),
@@ -262,7 +295,10 @@ class _LoginScreenState extends State<LoginScreen> {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          const Text('معندكش حساب؟', style: TextStyle(fontSize: 14, color: AppColors.muted)),
+          const Text(
+            'معندكش حساب؟',
+            style: TextStyle(fontSize: 14, color: AppColors.muted),
+          ),
           const SizedBox(width: 4),
           _LinkButton(
             label: 'أنشئ حساب جديد',
@@ -286,8 +322,16 @@ class _Header extends StatelessWidget {
         color: AppColors.light,
         child: Stack(
           children: [
-            const Positioned(top: -90, left: -70, child: Blob(size: 220, color: AppColors.light2)),
-            const Positioned(bottom: -40, right: -30, child: Blob(size: 140, color: AppColors.light2)),
+            const Positioned(
+              top: -90,
+              left: -70,
+              child: Blob(size: 220, color: AppColors.light2),
+            ),
+            const Positioned(
+              bottom: -40,
+              right: -30,
+              child: Blob(size: 140, color: AppColors.light2),
+            ),
             const Positioned(
               top: 46,
               right: 48,
@@ -334,7 +378,10 @@ class _Header extends StatelessWidget {
                     const SizedBox(height: 10),
                     const Text(
                       'صيدلية السلاب',
-                      style: TextStyle(fontSize: 22, fontWeight: FontWeight.w700),
+                      style: TextStyle(
+                        fontSize: 22,
+                        fontWeight: FontWeight.w700,
+                      ),
                     ),
                   ],
                 ),
@@ -354,13 +401,21 @@ class _Label extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Text(
-        text,
-        style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500, color: AppColors.ink2),
-      );
+    text,
+    style: const TextStyle(
+      fontSize: 14,
+      fontWeight: FontWeight.w500,
+      color: AppColors.ink2,
+    ),
+  );
 }
 
 class _LinkButton extends StatelessWidget {
-  const _LinkButton({required this.label, required this.onTap, this.bold = false});
+  const _LinkButton({
+    required this.label,
+    required this.onTap,
+    this.bold = false,
+  });
 
   final String label;
   final VoidCallback onTap;

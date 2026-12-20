@@ -1,0 +1,34 @@
+[
+ {
+  "number": "123",
+  "title_ar": "الإسعاف",
+  "title_en": "Ambulance",
+  "note_ar": "لطلب سيارة إسعاف في الحالات الطبية الطارئة.",
+  "note_en": "For an ambulance in a medical emergency.",
+  "source_url": "https://www.gov.uk/foreign-travel-advice/egypt/getting-help"
+ },
+ {
+  "number": "137",
+  "title_ar": "تنسيق الرعاية العاجلة والحرجة",
+  "title_en": "Urgent & critical-care coordination",
+  "note_ar": "للتنسيق بشأن الرعايات المركزة والحضّانات والدم؛ ليس بديلًا لطلب الإسعاف.",
+  "note_en": "Coordination for intensive care, incubators and blood. Not a substitute for requesting an ambulance.",
+  "source_url": ""
+ },
+ {
+  "number": "15322",
+  "title_ar": "الهلال الأحمر المصري",
+  "title_en": "Egyptian Red Crescent",
+  "note_ar": "للتواصل وطلبات الإغاثة. ليس خط إرسال سيارات إسعاف، ولم تُوثق ساعات الرد.",
+  "note_en": "Contact and relief requests. Not an ambulance dispatch line; response hours are not verified.",
+  "source_url": ""
+ },
+ {
+  "number": "0502202666",
+  "title_ar": "مستشفى الطوارئ بجامعة المنصورة",
+  "title_en": "Mansoura University Emergency Hospital",
+  "note_ar": "هاتف المستشفى المباشر، وليس خط تنسيق إسعاف أو تأكيد توافر أسرّة.",
+  "note_en": "Direct hospital phone, not ambulance coordination or confirmation of bed availability.",
+  "source_url": ""
+ }
+]

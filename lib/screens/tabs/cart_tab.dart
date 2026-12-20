@@ -5,7 +5,7 @@ import '../../core/app_toast.dart';
 import '../../data/models.dart';
 import '../../data/static_data.dart';
 import '../../state/app_state.dart';
-import '../../widgets/art_painters.dart';
+import '../../widgets/catalog_media.dart';
 import '../../widgets/common.dart';
 
 class CartTab extends StatelessWidget {
@@ -35,7 +35,7 @@ class CartTab extends StatelessWidget {
             children: [
               const Expanded(
                 child: Text(
-                  'سلة المشتريات',
+                  'قائمة الاستفسار',
                   style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700),
                 ),
               ),
@@ -71,27 +71,40 @@ class CartTab extends StatelessWidget {
             child: Container(
               width: 92 + 24,
               height: 92 + 24,
-              decoration: const BoxDecoration(color: AppColors.light, shape: BoxShape.circle),
+              decoration: const BoxDecoration(
+                color: AppColors.light,
+                shape: BoxShape.circle,
+              ),
               alignment: Alignment.center,
               child: Container(
                 width: 92,
                 height: 92,
-                decoration: const BoxDecoration(color: AppColors.primary, shape: BoxShape.circle),
-                child: const Icon(Icons.check_rounded, color: Colors.white, size: 48),
+                decoration: const BoxDecoration(
+                  color: AppColors.primary,
+                  shape: BoxShape.circle,
+                ),
+                child: const Icon(
+                  Icons.check_rounded,
+                  color: Colors.white,
+                  size: 48,
+                ),
               ),
             ),
           ),
           const SizedBox(height: 16),
-          const Text('تم استلام طلبك', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700)),
+          const Text(
+            'تمت مراجعة القائمة محليًا',
+            style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700),
+          ),
           const SizedBox(height: 8),
           const Text(
-            'الصيدلي هيراجع الطلب ويتواصل معاك لتأكيد التوصيل',
+            'هذه نسخة عرض فقط. لم يتم إرسال طلب إلى أي صيدلية.',
             textAlign: TextAlign.center,
             style: TextStyle(fontSize: 14, color: AppColors.muted, height: 1.6),
           ),
           const SizedBox(height: 16),
           PrimaryButton(
-            label: 'متابعة التسوق',
+            label: 'متابعة التصفح',
             height: 50,
             radius: 16,
             fontSize: 15,
@@ -115,15 +128,25 @@ class CartTab extends StatelessWidget {
             child: Container(
               width: 110,
               height: 110,
-              decoration: const BoxDecoration(color: AppColors.light, shape: BoxShape.circle),
-              child: const Icon(Icons.shopping_cart_outlined, size: 50, color: AppColors.primary),
+              decoration: const BoxDecoration(
+                color: AppColors.light,
+                shape: BoxShape.circle,
+              ),
+              child: const Icon(
+                Icons.shopping_cart_outlined,
+                size: 50,
+                color: AppColors.primary,
+              ),
             ),
           ),
           const SizedBox(height: 20),
-          const Text('السلة فاضية', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
+          const Text(
+            'القائمة فارغة',
+            style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+          ),
           const SizedBox(height: 10),
           const Text(
-            'ضيف منتجاتك من الرئيسية وهتلاقيها هنا',
+            'أضف المنتجات من الكتالوج لتجميعها ومراجعتها هنا',
             textAlign: TextAlign.center,
             style: TextStyle(fontSize: 14, color: AppColors.muted),
           ),
@@ -145,35 +168,12 @@ class CartTab extends StatelessWidget {
 
   // ---------- قائمة المنتجات ----------
   Widget _list(AppState state) {
-    final remaining = AppState.freeDeliveryAt - state.subtotal;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         for (final p in state.cartProducts) ...[
           _CartItem(key: ValueKey(p.id), product: p, state: state),
           const SizedBox(height: 12),
-        ],
-        if (state.subtotal > 0 && remaining > 0) ...[
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-            decoration: BoxDecoration(
-              color: AppColors.light,
-              borderRadius: BorderRadius.circular(16),
-            ),
-            child: Row(
-              children: [
-                const Icon(Icons.local_shipping_outlined, size: 20, color: AppColors.primaryDark),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: Text(
-                    'ضيف بـ ${StaticData.money(remaining)} كمان والتوصيل يبقى مجاني',
-                    style: const TextStyle(fontSize: 13, color: AppColors.primaryDark),
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 16),
         ],
         Container(
           padding: const EdgeInsets.all(18),
@@ -184,22 +184,21 @@ class CartTab extends StatelessWidget {
           ),
           child: Column(
             children: [
-              _SummaryRow(label: 'المجموع', value: StaticData.money(state.subtotal)),
-              const SizedBox(height: 10),
-              _SummaryRow(
-                label: 'التوصيل',
-                value: state.delivery == 0 ? 'مجاني' : StaticData.money(state.delivery),
-              ),
-              const SizedBox(height: 10),
-              const Divider(height: 1, color: Color(0xFFE8F0F6)),
+              const _SummaryRow(label: 'التوصيل', value: 'غير محدد في الملف'),
               const SizedBox(height: 10),
               Row(
                 children: [
                   const Expanded(
-                    child: Text('الإجمالي', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+                    child: Text(
+                      'إجمالي تقديري',
+                      style: TextStyle(
+                        fontSize: 17,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
                   ),
                   Text(
-                    StaticData.money(state.total),
+                    StaticData.money(state.subtotal),
                     style: const TextStyle(
                       fontSize: 17,
                       fontWeight: FontWeight.w700,
@@ -212,7 +211,12 @@ class CartTab extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 16),
-        PrimaryButton(label: 'تأكيد الطلب', onTap: state.checkout),
+        const Text(
+          'الأسعار حسب المصدر ولا تشمل رسوم التوصيل. لا يتم إرسال طلب أو الدفع في هذه النسخة.',
+          style: TextStyle(fontSize: 12, color: AppColors.muted),
+        ),
+        const SizedBox(height: 12),
+        PrimaryButton(label: 'إنهاء المراجعة المحلية', onTap: state.checkout),
       ],
     );
   }
@@ -228,7 +232,12 @@ class _SummaryRow extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Expanded(child: Text(label, style: const TextStyle(fontSize: 14, color: AppColors.muted))),
+        Expanded(
+          child: Text(
+            label,
+            style: const TextStyle(fontSize: 14, color: AppColors.muted),
+          ),
+        ),
         Text(value, style: const TextStyle(fontSize: 14, color: AppColors.ink)),
       ],
     );
@@ -264,7 +273,10 @@ class _CartItem extends StatelessWidget {
                 color: p.bg,
                 borderRadius: BorderRadius.circular(16),
               ),
-              child: ProductArt(kind: p.kind, color: p.fg, size: 46),
+              child: Padding(
+                padding: const EdgeInsets.all(4),
+                child: CatalogImage(path: p.image),
+              ),
             ),
             const SizedBox(width: 12),
             Expanded(
@@ -279,7 +291,11 @@ class _CartItem extends StatelessWidget {
                           p.name,
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600, height: 1.35),
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w600,
+                            height: 1.35,
+                          ),
                         ),
                       ),
                       const SizedBox(width: 6),
@@ -296,7 +312,11 @@ class _CartItem extends StatelessWidget {
                             color: AppColors.dangerBg,
                             borderRadius: BorderRadius.circular(10),
                           ),
-                          child: const Icon(Icons.delete_outline_rounded, size: 18, color: AppColors.danger),
+                          child: const Icon(
+                            Icons.delete_outline_rounded,
+                            size: 18,
+                            color: AppColors.danger,
+                          ),
                         ),
                       ),
                     ],

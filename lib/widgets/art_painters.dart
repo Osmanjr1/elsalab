@@ -51,25 +51,30 @@ Path _poly(List<Offset> pts, {bool close = true}) {
 
 /// علامة + صغيرة (مستخدمة على العلب).
 Path _plus(double x, double y) => _poly([
-      Offset(x, y),
-      Offset(x + 4, y),
-      Offset(x + 4, y + 3),
-      Offset(x + 7, y + 3),
-      Offset(x + 7, y + 7),
-      Offset(x + 4, y + 7),
-      Offset(x + 4, y + 10),
-      Offset(x, y + 10),
-      Offset(x, y + 7),
-      Offset(x - 3, y + 7),
-      Offset(x - 3, y + 3),
-      Offset(x, y + 3),
-    ]);
+  Offset(x, y),
+  Offset(x + 4, y),
+  Offset(x + 4, y + 3),
+  Offset(x + 7, y + 3),
+  Offset(x + 7, y + 7),
+  Offset(x + 4, y + 7),
+  Offset(x + 4, y + 10),
+  Offset(x, y + 10),
+  Offset(x, y + 7),
+  Offset(x - 3, y + 7),
+  Offset(x - 3, y + 3),
+  Offset(x, y + 3),
+]);
 
 // ===================================================================
 // رسمة المنتج/القسم
 // ===================================================================
 class ProductArt extends StatelessWidget {
-  const ProductArt({super.key, required this.kind, required this.color, this.size = 66});
+  const ProductArt({
+    super.key,
+    required this.kind,
+    required this.color,
+    this.size = 66,
+  });
 
   final ArtKind kind;
   final Color color;
@@ -107,7 +112,12 @@ class _ProductArtPainter extends _GridPainter {
         canvas.drawCircle(const Offset(32, 35), 3.5, _fill(fg));
       case ArtKind.tube:
         canvas.drawPath(
-          _poly(const [Offset(20, 10), Offset(44, 10), Offset(40, 50), Offset(24, 50)]),
+          _poly(const [
+            Offset(20, 10),
+            Offset(44, 10),
+            Offset(40, 50),
+            Offset(24, 50),
+          ]),
           _fill(fg),
         );
         canvas.drawRRect(_rr(26, 50, 12, 7, 2), _fill(fg, .7));
@@ -170,8 +180,8 @@ class LogoMark extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ExcludeSemantics(
-        child: CustomPaint(size: Size.square(size), painter: const _LogoPainter()),
-      );
+    child: CustomPaint(size: Size.square(size), painter: const _LogoPainter()),
+  );
 }
 
 class _LogoPainter extends _GridPainter {
@@ -209,9 +219,9 @@ class CapsuleArt extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => CustomPaint(
-        size: Size(width, width / 2),
-        painter: const _CapsulePainter(),
-      );
+    size: Size(width, width / 2),
+    painter: const _CapsulePainter(),
+  );
 }
 
 class _CapsulePainter extends _GridPainter {
@@ -220,13 +230,25 @@ class _CapsulePainter extends _GridPainter {
   @override
   void paintGrid(Canvas canvas) {
     canvas.drawRRect(
-      RRect.fromLTRBAndCorners(1, 1, 26, 25,
-          topLeft: const Radius.circular(12), bottomLeft: const Radius.circular(12)),
+      RRect.fromLTRBAndCorners(
+        1,
+        1,
+        26,
+        25,
+        topLeft: const Radius.circular(12),
+        bottomLeft: const Radius.circular(12),
+      ),
       _fill(AppColors.primary),
     );
     canvas.drawRRect(
-      RRect.fromLTRBAndCorners(26, 1, 51, 25,
-          topRight: const Radius.circular(12), bottomRight: const Radius.circular(12)),
+      RRect.fromLTRBAndCorners(
+        26,
+        1,
+        51,
+        25,
+        topRight: const Radius.circular(12),
+        bottomRight: const Radius.circular(12),
+      ),
       _fill(AppColors.sky),
     );
     final hl = Path()
@@ -260,14 +282,14 @@ class MiniBottleArt extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => CustomPaint(
-        size: Size(width, width * 52 / 40),
-        painter: _MiniBottlePainter(cap, body, label, cross),
-      );
+    size: Size(width, width * 52 / 40),
+    painter: _MiniBottlePainter(cap, body, label, cross),
+  );
 }
 
 class _MiniBottlePainter extends _GridPainter {
   const _MiniBottlePainter(this.cap, this.body, this.label, this.cross)
-      : super(const Size(40, 52));
+    : super(const Size(40, 52));
 
   final Color cap;
   final Color body;
@@ -284,7 +306,10 @@ class _MiniBottlePainter extends _GridPainter {
 
   @override
   bool shouldRepaint(covariant _MiniBottlePainter old) =>
-      old.cap != cap || old.body != body || old.label != label || old.cross != cross;
+      old.cap != cap ||
+      old.body != body ||
+      old.label != label ||
+      old.cross != cross;
 }
 
 // ===================================================================
@@ -307,7 +332,11 @@ class _PillPainter extends _GridPainter {
   void paintGrid(Canvas canvas) {
     canvas.drawCircle(const Offset(19, 19), 16, _fill(Colors.white));
     canvas.drawCircle(const Offset(19, 19), 16, _stroke(AppColors.sky, 3));
-    canvas.drawLine(const Offset(8, 19), const Offset(30, 19), _stroke(AppColors.sky, 3));
+    canvas.drawLine(
+      const Offset(8, 19),
+      const Offset(30, 19),
+      _stroke(AppColors.sky, 3),
+    );
   }
 
   @override
@@ -401,7 +430,12 @@ class _AvatarPainter extends _GridPainter {
 // دايرة متقطعة (حوالين اللوجو في السبلاش)
 // ===================================================================
 class DashedCirclePainter extends CustomPainter {
-  const DashedCirclePainter({this.color = AppColors.sky2, this.strokeWidth = 2, this.dash = 7, this.gap = 6});
+  const DashedCirclePainter({
+    this.color = AppColors.sky2,
+    this.strokeWidth = 2,
+    this.dash = 7,
+    this.gap = 6,
+  });
 
   final Color color;
   final double strokeWidth;
@@ -452,7 +486,8 @@ class DashedRRectPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final rect = (Offset.zero & size).deflate(strokeWidth / 2);
-    final path = Path()..addRRect(RRect.fromRectAndRadius(rect, Radius.circular(radius)));
+    final path = Path()
+      ..addRRect(RRect.fromRectAndRadius(rect, Radius.circular(radius)));
     final paint = Paint()
       ..color = color
       ..style = PaintingStyle.stroke
@@ -508,11 +543,15 @@ class HeartbeatPainter extends CustomPainter {
       end = len;
     }
     if (end > start) {
-      canvas.drawPath(metric.extractPath(start, end), _stroke(AppColors.primary, 3));
+      canvas.drawPath(
+        metric.extractPath(start, end),
+        _stroke(AppColors.primary, 3),
+      );
     }
     canvas.restore();
   }
 
   @override
-  bool shouldRepaint(covariant HeartbeatPainter old) => old.progress != progress;
+  bool shouldRepaint(covariant HeartbeatPainter old) =>
+      old.progress != progress;
 }

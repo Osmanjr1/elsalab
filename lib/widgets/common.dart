@@ -119,12 +119,18 @@ class PrimaryButton extends StatelessWidget {
               ),
               const SizedBox(width: 10),
             ],
-            Text(
-              label,
-              style: TextStyle(
-                color: Colors.white,
-                fontSize: fontSize,
-                fontWeight: FontWeight.w600,
+            Flexible(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  label,
+                  maxLines: 1,
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: fontSize,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
               ),
             ),
           ],
@@ -235,7 +241,10 @@ class _AppTextFieldState extends State<AppTextField> {
                 isCollapsed: true,
                 border: InputBorder.none,
                 hintText: widget.hint,
-                hintStyle: TextStyle(fontSize: widget.fontSize, color: AppColors.hint),
+                hintStyle: TextStyle(
+                  fontSize: widget.fontSize,
+                  color: AppColors.hint,
+                ),
               ),
             ),
           ),
@@ -273,8 +282,10 @@ class EntryAnimation extends StatefulWidget {
 
 class _EntryAnimationState extends State<EntryAnimation>
     with SingleTickerProviderStateMixin {
-  late final AnimationController _c =
-      AnimationController(vsync: this, duration: widget.duration);
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: widget.duration,
+  );
   Timer? _timer;
 
   @override
@@ -347,9 +358,12 @@ class Floating extends StatefulWidget {
   State<Floating> createState() => _FloatingState();
 }
 
-class _FloatingState extends State<Floating> with SingleTickerProviderStateMixin {
-  late final AnimationController _c =
-      AnimationController(vsync: this, duration: widget.period)..repeat();
+class _FloatingState extends State<Floating>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: widget.period,
+  )..repeat();
 
   @override
   void dispose() {
@@ -375,7 +389,12 @@ class _FloatingState extends State<Floating> with SingleTickerProviderStateMixin
 // سويتش بالشكل اللي في التصميم
 // ===================================================================
 class AppSwitch extends StatelessWidget {
-  const AppSwitch({super.key, required this.value, required this.onTap, this.label});
+  const AppSwitch({
+    super.key,
+    required this.value,
+    required this.onTap,
+    this.label,
+  });
 
   final bool value;
   final VoidCallback onTap;
@@ -415,7 +434,11 @@ class AppSwitch extends StatelessWidget {
                     color: Colors.white,
                     shape: BoxShape.circle,
                     boxShadow: [
-                      BoxShadow(color: Color(0x2E000000), blurRadius: 6, offset: Offset(0, 2)),
+                      BoxShadow(
+                        color: Color(0x2E000000),
+                        blurRadius: 6,
+                        offset: Offset(0, 2),
+                      ),
                     ],
                   ),
                 ),
@@ -515,10 +538,10 @@ class Blob extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => IgnorePointer(
-        child: Container(
-          width: size,
-          height: size,
-          decoration: BoxDecoration(color: color, shape: BoxShape.circle),
-        ),
-      );
+    child: Container(
+      width: size,
+      height: size,
+      decoration: BoxDecoration(color: color, shape: BoxShape.circle),
+    ),
+  );
 }

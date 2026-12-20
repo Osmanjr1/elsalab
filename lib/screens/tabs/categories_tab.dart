@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../../core/app_colors.dart';
-import '../../data/static_data.dart';
 import '../../state/app_state.dart';
 import '../../widgets/art_painters.dart';
 import '../../widgets/common.dart';
@@ -18,7 +17,10 @@ class CategoriesTab extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const Text('الأقسام', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700)),
+          const Text(
+            'الأقسام',
+            style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700),
+          ),
           const SizedBox(height: 4),
           const Text(
             'اختار القسم وشوف كل منتجاته',
@@ -27,12 +29,13 @@ class CategoriesTab extends StatelessWidget {
           const SizedBox(height: 18),
           LayoutBuilder(
             builder: (context, constraints) {
-              final w = (constraints.maxWidth - 12) / 2;
+              final columns = (constraints.maxWidth / 155).floor().clamp(1, 5);
+              final w = (constraints.maxWidth - 12 * (columns - 1)) / columns;
               return Wrap(
                 spacing: 12,
                 runSpacing: 12,
                 children: [
-                  for (final c in StaticData.categories)
+                  for (final c in state.catalog.categories)
                     SizedBox(
                       width: w,
                       child: EntryAnimation(
@@ -58,19 +61,29 @@ class CategoriesTab extends StatelessWidget {
                                     color: c.bg,
                                     borderRadius: BorderRadius.circular(20),
                                   ),
-                                  child: ProductArt(kind: c.kind, color: c.fg, size: 44),
+                                  child: ProductArt(
+                                    kind: c.kind,
+                                    color: c.fg,
+                                    size: 44,
+                                  ),
                                 ),
                                 const SizedBox(height: 12),
                                 Text(
                                   c.name,
-                                  maxLines: 1,
+                                  maxLines: 2,
                                   overflow: TextOverflow.ellipsis,
-                                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+                                  style: const TextStyle(
+                                    fontSize: 15,
+                                    fontWeight: FontWeight.w600,
+                                  ),
                                 ),
                                 const SizedBox(height: 2),
                                 Text(
-                                  '${StaticData.countIn(c.id)} منتج',
-                                  style: const TextStyle(fontSize: 12, color: AppColors.muted),
+                                  '${state.catalog.countIn(c.id)} منتج',
+                                  style: const TextStyle(
+                                    fontSize: 12,
+                                    color: AppColors.muted,
+                                  ),
                                 ),
                               ],
                             ),

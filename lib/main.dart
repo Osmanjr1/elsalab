@@ -4,6 +4,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'core/app_theme.dart';
 import 'core/app_toast.dart';
+import 'data/static_data.dart';
 import 'screens/splash_screen.dart';
 import 'state/app_state.dart';
 
@@ -19,7 +20,55 @@ void main() {
       systemNavigationBarIconBrightness: Brightness.dark,
     ),
   );
-  runApp(ElsalabApp(state: AppState()));
+  runApp(const CatalogBootstrap());
+}
+
+/// تحميل الـ assets مرة واحدة مع حالة خطأ قابلة لإعادة المحاولة.
+class CatalogBootstrap extends StatefulWidget {
+  const CatalogBootstrap({super.key});
+  @override
+  State<CatalogBootstrap> createState() => _CatalogBootstrapState();
+}
+
+class _CatalogBootstrapState extends State<CatalogBootstrap> {
+  late Future<AppState> _load = LocalCatalog.load().then(
+    (catalog) => AppState(catalog: catalog),
+  );
+
+  @override
+  Widget build(BuildContext context) => FutureBuilder<AppState>(
+    future: _load,
+    builder: (context, snapshot) {
+      if (snapshot.hasData) return ElsalabApp(state: snapshot.data!);
+      return MaterialApp(
+        locale: const Locale('ar'),
+        supportedLocales: const [Locale('ar')],
+        localizationsDelegates: GlobalMaterialLocalizations.delegates,
+        theme: AppTheme.light,
+        debugShowCheckedModeBanner: false,
+        home: Scaffold(
+          body: Center(
+            child: snapshot.hasError
+                ? Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Text('تعذر تحميل بيانات الكتالوج'),
+                      TextButton(
+                        onPressed: () => setState(() {
+                          _load = LocalCatalog.load().then(
+                            (catalog) => AppState(catalog: catalog),
+                          );
+                        }),
+                        child: const Text('إعادة المحاولة'),
+                      ),
+                    ],
+                  )
+                : const CircularProgressIndicator(),
+          ),
+        ),
+      );
+    },
+  );
 }
 
 class ElsalabApp extends StatelessWidget {
@@ -45,7 +94,10 @@ class ElsalabApp extends StatelessWidget {
           final mq = MediaQuery.of(context);
           return MediaQuery(
             data: mq.copyWith(
-              textScaler: mq.textScaler.clamp(minScaleFactor: 0.9, maxScaleFactor: 1.15),
+              textScaler: mq.textScaler.clamp(
+                minScaleFactor: 0.9,
+                maxScaleFactor: 1.15,
+              ),
             ),
             child: ToastHost(child: child ?? const SizedBox.shrink()),
           );

@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 
 import '../../core/app_colors.dart';
 import '../../core/app_toast.dart';
-import '../../data/static_data.dart';
 import '../../state/app_state.dart';
 import '../../widgets/art_painters.dart';
 import '../../widgets/common.dart';
 import '../../widgets/product_card.dart';
+import '../directory_screen.dart';
 
 class HomeTab extends StatefulWidget {
   const HomeTab({super.key});
@@ -16,8 +16,9 @@ class HomeTab extends StatefulWidget {
 }
 
 class _HomeTabState extends State<HomeTab> {
-  late final TextEditingController _search =
-      TextEditingController(text: AppScope.read(context).query);
+  late final TextEditingController _search = TextEditingController(
+    text: AppScope.read(context).query,
+  );
 
   @override
   void dispose() {
@@ -25,72 +26,195 @@ class _HomeTabState extends State<HomeTab> {
     super.dispose();
   }
 
-  String get _greeting => DateTime.now().hour < 12 ? 'صباح الخير' : 'مساء الخير';
+  String get _greeting =>
+      DateTime.now().hour < 12 ? 'صباح الخير' : 'مساء الخير';
 
-  void _shopVitamins(AppState state) {
-    _search.clear();
-    state.query = '';
-    state.pickCat('vit');
-  }
+  void _openDirectory() => Navigator.of(
+    context,
+  ).push<void>(MaterialPageRoute(builder: (_) => const DirectoryScreen()));
 
   @override
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
     final products = state.filteredProducts;
+    final visible = products.take(state.visibleLimit).toList();
+    if (_search.text != state.query) {
+      _search.value = TextEditingValue(
+        text: state.query,
+        selection: TextSelection.collapsed(offset: state.query.length),
+      );
+    }
 
-    return SingleChildScrollView(
-      padding: const EdgeInsets.only(top: 22, bottom: 28),
+    return CustomScrollView(
       keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          _pad(_header(state)),
-          const SizedBox(height: 12),
-          _pad(_location()),
-          const SizedBox(height: 20),
-          _pad(
-            AppTextField(
-              controller: _search,
-              icon: Icons.search_rounded,
-              hint: 'ابحث عن دواء أو منتج…',
-              height: 52,
-              radius: 18,
-              fill: Colors.white,
-              borderColor: const Color(0xFFE1ECF4),
-              fontSize: 15,
-              textInputAction: TextInputAction.search,
-              onChanged: state.setQuery,
+      slivers: [
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.only(top: 22),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                _pad(_header(state)),
+                const SizedBox(height: 12),
+                _pad(_location()),
+                const SizedBox(height: 20),
+                _pad(
+                  AppTextField(
+                    controller: _search,
+                    icon: Icons.search_rounded,
+                    hint: 'ابحث بالاسم أو القسم…',
+                    height: 52,
+                    radius: 18,
+                    fill: Colors.white,
+                    borderColor: const Color(0xFFE1ECF4),
+                    fontSize: 15,
+                    textInputAction: TextInputAction.search,
+                    onChanged: state.setQuery,
+                  ),
+                ),
+                const SizedBox(height: 18),
+                _pad(_banner(state)),
+                const SizedBox(height: 14),
+                _pad(
+                  OutlinedButton.icon(
+                    onPressed: _openDirectory,
+                    icon: const Icon(Icons.local_hospital_outlined),
+                    label: const Text('دليل الصيدليات والمستشفيات'),
+                  ),
+                ),
+                const SizedBox(height: 14),
+                _pad(
+                  _sectionHeader(
+                    'الأقسام',
+                    trailing: _TextAction(
+                      'عرض الكل',
+                      () => state.setTab(AppTab.cats),
+                    ),
+                  ),
+                ),
+                _chips(state),
+                const SizedBox(height: 10),
+                _pad(
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 4,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      FilterChip(
+                        label: const Text('متاح لدى المصدر'),
+                        selected: state.onlyAvailable,
+                        onSelected: state.setAvailability,
+                      ),
+                      if (state.favoritesOnly)
+                        InputChip(
+                          label: const Text('المفضلة'),
+                          onDeleted: state.clearFavoritesFilter,
+                        )
+                      else
+                        ActionChip(
+                          avatar: const Icon(Icons.favorite_border, size: 18),
+                          label: const Text('المفضلة'),
+                          onPressed: state.showFavorites,
+                        ),
+                      PopupMenuButton<String>(
+                        tooltip: 'ترتيب المنتجات',
+                        initialValue: state.sort,
+                        onSelected: state.setSort,
+                        itemBuilder: (_) => const [
+                          PopupMenuItem(
+                            value: 'default',
+                            child: Text('ترتيب المصدر'),
+                          ),
+                          PopupMenuItem(
+                            value: 'priceAsc',
+                            child: Text('السعر: الأقل أولاً'),
+                          ),
+                          PopupMenuItem(
+                            value: 'priceDesc',
+                            child: Text('السعر: الأعلى أولاً'),
+                          ),
+                        ],
+                        child: const Padding(
+                          padding: EdgeInsets.all(8),
+                          child: Icon(Icons.sort_rounded),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 12),
+                _pad(
+                  _sectionHeader(
+                    state.listTitle,
+                    trailing: Text(
+                      '${products.length} منتج',
+                      style: const TextStyle(
+                        fontSize: 13,
+                        color: AppColors.muted,
+                      ),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 4),
+                _pad(
+                  const Text(
+                    'الأسعار والتوفر من نسخة الكتالوج المرفقة وليست بيانات لحظية.',
+                    style: TextStyle(fontSize: 11, color: AppColors.muted),
+                  ),
+                ),
+                const SizedBox(height: 12),
+              ],
             ),
           ),
-          const SizedBox(height: 20),
-          _pad(_banner(state)),
-          const SizedBox(height: 20),
-          _pad(_rxCard()),
-          const SizedBox(height: 20),
-          _pad(_sectionHeader(
-            'الأقسام',
-            trailing: _TextAction('عرض الكل', () => state.setTab(AppTab.cats)),
-          )),
-          const SizedBox(height: 4),
-          _chips(state),
-          const SizedBox(height: 20),
-          _pad(_sectionHeader(
-            state.listTitle,
-            trailing: Text(
-              '${products.length} منتج',
-              style: const TextStyle(fontSize: 13, color: AppColors.muted),
+        ),
+        if (visible.isEmpty)
+          SliverToBoxAdapter(child: _noResults())
+        else
+          SliverPadding(
+            padding: const EdgeInsets.symmetric(horizontal: 20),
+            sliver: SliverLayoutBuilder(
+              builder: (context, constraints) {
+                final cols = (constraints.crossAxisExtent / 150).floor().clamp(
+                  1,
+                  5,
+                );
+                return SliverGrid.builder(
+                  gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                    crossAxisCount: cols.toInt(),
+                    crossAxisSpacing: 12,
+                    mainAxisSpacing: 12,
+                    mainAxisExtent: 310,
+                  ),
+                  itemCount: visible.length,
+                  itemBuilder: (_, index) => ProductCard(
+                    key: ValueKey(visible[index].id),
+                    product: visible[index],
+                  ),
+                );
+              },
             ),
-          )),
-          const SizedBox(height: 12),
-          if (products.isEmpty) _noResults(),
-          _pad(_grid(products.map((p) => ProductCard(key: ValueKey(p.id), product: p)).toList())),
-        ],
-      ),
+          ),
+        SliverToBoxAdapter(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 18, 20, 28),
+            child: visible.length < products.length
+                ? OutlinedButton(
+                    onPressed: state.loadMore,
+                    child: Text(
+                      'عرض المزيد (${visible.length} من ${products.length})',
+                    ),
+                  )
+                : const SizedBox.shrink(),
+          ),
+        ),
+      ],
     );
   }
 
-  Widget _pad(Widget child) =>
-      Padding(padding: const EdgeInsets.symmetric(horizontal: 20), child: child);
+  Widget _pad(Widget child) => Padding(
+    padding: const EdgeInsets.symmetric(horizontal: 20),
+    child: child,
+  );
 
   Widget _header(AppState state) {
     return Row(
@@ -124,13 +248,19 @@ class _HomeTabState extends State<HomeTab> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(_greeting, style: const TextStyle(fontSize: 13, color: AppColors.muted)),
+              Text(
+                _greeting,
+                style: const TextStyle(fontSize: 13, color: AppColors.muted),
+              ),
               const SizedBox(height: 2),
               Text(
                 state.userName,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
             ],
           ),
@@ -156,7 +286,11 @@ class _HomeTabState extends State<HomeTab> {
             child: Stack(
               alignment: Alignment.center,
               children: [
-                const Icon(Icons.notifications_none_rounded, size: 24, color: AppColors.ink2),
+                const Icon(
+                  Icons.notifications_none_rounded,
+                  size: 24,
+                  color: AppColors.ink2,
+                ),
                 Positioned(
                   top: 11,
                   left: 12,
@@ -178,163 +312,70 @@ class _HomeTabState extends State<HomeTab> {
     );
   }
 
-  Widget _location() {
-    return const Row(
-      children: [
-        Icon(Icons.location_on_outlined, size: 16, color: AppColors.muted),
-        SizedBox(width: 6),
-        Text('التوصيل إلى: ', style: TextStyle(fontSize: 13, color: AppColors.muted)),
-        Flexible(
-          child: Text(
-            StaticData.deliveryAddress,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(fontSize: 13, color: AppColors.ink, fontWeight: FontWeight.w600),
-          ),
+  Widget _location() => const Row(
+    children: [
+      Icon(Icons.location_on_outlined, size: 16, color: AppColors.muted),
+      SizedBox(width: 6),
+      Expanded(
+        child: Text(
+          'دليل المنصورة • بيانات الكتالوج المحلي',
+          style: TextStyle(fontSize: 13, color: AppColors.muted),
         ),
-      ],
-    );
-  }
+      ),
+    ],
+  );
 
-  Widget _banner(AppState state) {
-    return ClipRRect(
+  Widget _banner(AppState state) => Container(
+    padding: const EdgeInsets.all(20),
+    decoration: BoxDecoration(
+      color: AppColors.primary,
       borderRadius: BorderRadius.circular(26),
-      child: Container(
-        constraints: const BoxConstraints(minHeight: 150),
-        color: AppColors.primary,
-        child: Stack(
-          children: [
-            const Positioned(left: -50, top: -40, child: Blob(size: 190, color: Color(0xFF1E8ED3))),
-            const Positioned(left: 70, bottom: -40, child: Blob(size: 90, color: Color(0xFF2A9BE0))),
-            const Positioned(
-              left: 24,
-              top: 30,
-              child: Floating(
-                period: Duration(milliseconds: 3200),
-                child: MiniBottleArt(
-                  width: 77,
-                  cap: Colors.white,
-                  body: Color(0xFFBEE3F8),
-                  label: Colors.white,
-                  cross: AppColors.primary,
+    ),
+    child: Row(
+      children: [
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'كتالوج الأدوية والمنتجات',
+                style: TextStyle(
+                  fontSize: 21,
+                  fontWeight: FontWeight.w700,
+                  color: Colors.white,
                 ),
               ),
-            ),
-            Padding(
-              padding: const EdgeInsets.all(22),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                    decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: .18),
-                      borderRadius: BorderRadius.circular(999),
-                    ),
-                    child: const Text(
-                      'عروض الأسبوع',
-                      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: Colors.white),
-                    ),
-                  ),
-                  const SizedBox(height: 8),
-                  const SizedBox(
-                    width: 200,
-                    child: Text(
-                      'خصم على الفيتامينات والمكملات',
-                      style: TextStyle(
-                        fontSize: 22,
-                        fontWeight: FontWeight.w700,
-                        color: Colors.white,
-                        height: 1.35,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 12),
-                  Pressable(
-                    onTap: () => _shopVitamins(state),
-                    child: Container(
-                      height: 42,
-                      padding: const EdgeInsets.symmetric(horizontal: 18),
-                      decoration: BoxDecoration(
-                        color: Colors.white,
-                        borderRadius: BorderRadius.circular(14),
-                      ),
-                      child: const Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Text(
-                            'تسوّق الآن',
-                            style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: AppColors.primary),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-                ],
+              const SizedBox(height: 8),
+              Text(
+                '${state.catalog.products.length} منتج • ${state.catalog.categories.length - 1} قسم',
+                style: const TextStyle(color: Colors.white, fontSize: 13),
               ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget _rxCard() {
-    return CustomPaint(
-      foregroundPainter: const DashedRRectPainter(),
-      child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(22),
-        ),
-        child: Row(
-          children: [
-            Container(
-              width: 48,
-              height: 48,
-              decoration: BoxDecoration(
-                color: AppColors.light,
-                borderRadius: BorderRadius.circular(16),
+              const SizedBox(height: 8),
+              TextButton(
+                onPressed: () => state.setTab(AppTab.cats),
+                style: TextButton.styleFrom(
+                  backgroundColor: Colors.white,
+                  foregroundColor: AppColors.primary,
+                ),
+                child: const Text('تصفح الأقسام'),
               ),
-              child: const Icon(Icons.upload_file_outlined, color: AppColors.primary, size: 24),
-            ),
-            const SizedBox(width: 14),
-            const Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text('عندك روشتة؟', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
-                  SizedBox(height: 2),
-                  Text(
-                    'صوّرها وإحنا نجهّزلك الطلب',
-                    style: TextStyle(fontSize: 12, color: AppColors.muted),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(width: 10),
-            PrimaryButton(
-              label: 'ارفع',
-              height: 40,
-              radius: 12,
-              fontSize: 13,
-              shadow: false,
-              expand: false,
-              padding: const EdgeInsets.symmetric(horizontal: 14),
-              onTap: () => AppToast.show('رفع الروشتة — قريبًا'),
-            ),
-          ],
+            ],
+          ),
         ),
-      ),
-    );
-  }
+        const SizedBox(width: 12),
+        const Icon(Icons.medication_outlined, size: 70, color: Colors.white),
+      ],
+    ),
+  );
 
   Widget _sectionHeader(String title, {required Widget trailing}) {
     return Row(
       children: [
         Expanded(
-          child: Text(title, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+          child: Text(
+            title,
+            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
+          ),
         ),
         trailing,
       ],
@@ -347,10 +388,10 @@ class _HomeTabState extends State<HomeTab> {
       child: ListView.separated(
         scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.symmetric(horizontal: 20),
-        itemCount: StaticData.categories.length,
+        itemCount: state.catalog.categories.length,
         separatorBuilder: (_, _) => const SizedBox(width: 8),
         itemBuilder: (context, i) {
-          final c = StaticData.categories[i];
+          final c = state.catalog.categories[i];
           final active = c.id == state.catId;
           return Pressable(
             onTap: () => state.pickCat(c.id),
@@ -388,22 +429,12 @@ class _HomeTabState extends State<HomeTab> {
         children: [
           Icon(Icons.search_off_rounded, size: 40, color: AppColors.muted),
           SizedBox(height: 8),
-          Text('مفيش نتائج للبحث ده', style: TextStyle(fontSize: 15, color: AppColors.muted)),
+          Text(
+            'مفيش نتائج للبحث ده',
+            style: TextStyle(fontSize: 15, color: AppColors.muted),
+          ),
         ],
       ),
-    );
-  }
-
-  Widget _grid(List<Widget> items) {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final w = (constraints.maxWidth - 12) / 2;
-        return Wrap(
-          spacing: 12,
-          runSpacing: 12,
-          children: [for (final item in items) SizedBox(key: item.key, width: w, child: item)],
-        );
-      },
     );
   }
 }
@@ -426,7 +457,11 @@ class _TextAction extends StatelessWidget {
           alignment: Alignment.center,
           child: Text(
             label,
-            style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w500, color: AppColors.primary),
+            style: const TextStyle(
+              fontSize: 13,
+              fontWeight: FontWeight.w500,
+              color: AppColors.primary,
+            ),
           ),
         ),
       ),

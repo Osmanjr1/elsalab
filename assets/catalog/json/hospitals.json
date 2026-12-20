@@ -1,0 +1,159 @@
+[
+ {
+  "id": 1,
+  "name_ar": "مستشفى الطوارئ الجامعي",
+  "name_en": "University Emergency Hospital",
+  "short_name_ar": "الطوارئ الجامعي",
+  "short_name_en": "University ER",
+  "area_ar": "شارع جيهان السادات · حي الجامعة",
+  "area_en": "Gehan Al Sadat St · University district",
+  "kind": "general",
+  "phone": "0502202666",
+  "phone_official": true,
+  "reception_days": [
+   0,
+   2,
+   4
+  ],
+  "reception_days_ar": [
+   "الأحد",
+   "الثلاثاء",
+   "الخميس"
+  ],
+  "reception_days_en": [
+   "Sunday",
+   "Tuesday",
+   "Thursday"
+  ],
+  "emergency_hours_ar": "24 ساعة في أيام الاستقبال؛ من 8 ص إلى 8 ص اليوم التالي",
+  "emergency_hours_en": "24 hours on reception days; 08:00 to 08:00 next day",
+  "other_hours_ar": "زيارة المرضى: يوميًا 2–4 م. العيادات: اتصل للتأكيد",
+  "other_hours_en": "Patient visits: daily 14:00–16:00. Clinics: call to confirm",
+  "lat": 31.0432416,
+  "lng": 31.3654582,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Mansoura+University+Emergency+%26+Accident+Hospital&query_place_id=ChIJf_g2aNOd9xQR87TTSD2M4uU",
+  "source_url": "http://www2.mans.edu.eg/hospitals/emhospital/faq.htm"
+ },
+ {
+  "id": 2,
+  "name_ar": "مستشفى المنصورة الدولي",
+  "name_en": "Mansoura International Hospital",
+  "short_name_ar": "المنصورة الدولي",
+  "short_name_en": "International",
+  "area_ar": "متفرع من شارع عبد السلام عارف · قرب الاستاد",
+  "area_en": "Off Abdel Salam Aref St · near the stadium",
+  "kind": "general",
+  "phone": "",
+  "phone_official": false,
+  "reception_days": [
+   6,
+   1,
+   3
+  ],
+  "reception_days_ar": [
+   "السبت",
+   "الاثنين",
+   "الأربعاء"
+  ],
+  "reception_days_en": [
+   "Saturday",
+   "Monday",
+   "Wednesday"
+  ],
+  "emergency_hours_ar": "مناوبة منشورة: 8 ص–8 ص اليوم التالي ~. تقارير حديثة تذكر خدمة طوارئ 24 ساعة؛ أكّد مع 123",
+  "emergency_hours_en": "Published rotation: 08:00–08:00 next day ~. Recent reports describe 24-hour emergency service; confirm with 123",
+  "other_hours_ar": "مواعيد العيادات تختلف حسب التخصص؛ غير موثقة",
+  "other_hours_en": "Clinic hours vary by specialty; not verified",
+  "lat": 31.0321362,
+  "lng": 31.3909082,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9+%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A&query_place_id=ChIJhUnOFACd9xQRwryFZ5zWBFY",
+  "source_url": "https://www.elwatannews.com/news/details/8381108"
+ },
+ {
+  "id": 3,
+  "name_ar": "مستشفى المنصورة العام القديم · التخصصي",
+  "name_en": "Mansoura Old General · Specialized Hospital",
+  "short_name_ar": "العام القديم",
+  "short_name_en": "Old General",
+  "area_ar": "شارع الجمهورية · متفرع من علي باشا إبراهيم",
+  "area_en": "El Gomhouria St · off Ali Pasha Ibrahim St",
+  "kind": "general",
+  "phone": "0502948222",
+  "phone_official": false,
+  "reception_days": [
+   5
+  ],
+  "reception_days_ar": [
+   "الجمعة"
+  ],
+  "reception_days_en": [
+   "Friday"
+  ],
+  "emergency_hours_ar": "مناوبة الجمعة: 8 ص–8 ص السبت ~؛ أكّد هاتفيًا",
+  "emergency_hours_en": "Friday reception: 08:00–08:00 Saturday ~; call to confirm",
+  "other_hours_ar": "مواعيد العيادات غير موثقة؛ اتصل قبل الزيارة",
+  "other_hours_en": "Clinic hours not verified; call before visiting",
+  "lat": 31.0441204,
+  "lng": 31.3663155,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Mansoura+Specialized+Hospital&query_place_id=ChIJl_nQ7s-d9xQRFuTs-Pvy0E8",
+  "source_url": "https://www.elwatannews.com/news/details/8381108"
+ },
+ {
+  "id": 4,
+  "name_ar": "مركز طب وجراحة العيون الجامعي",
+  "name_en": "University Ophthalmic Center",
+  "short_name_ar": "مركز العيون",
+  "short_name_en": "Eye Center",
+  "area_ar": "شارع الجمهورية · مجمع مستشفيات الجامعة",
+  "area_en": "El Gomhouria St · University hospitals",
+  "kind": "eye",
+  "phone": "0502202064",
+  "phone_official": true,
+  "reception_days": [
+   0,
+   2,
+   4
+  ],
+  "reception_days_ar": [
+   "الأحد",
+   "الثلاثاء",
+   "الخميس"
+  ],
+  "reception_days_en": [
+   "Sunday",
+   "Tuesday",
+   "Thursday"
+  ],
+  "emergency_hours_ar": "طوارئ العيون: 24 ساعة الأحد والثلاثاء والخميس؛ أكّد توقيت بدء المناوبة",
+  "emergency_hours_en": "Eye emergencies: 24 hours on Sun, Tue and Thu; confirm shift start",
+  "other_hours_ar": "استقبال يومي 24 ساعة للعاملين بالجامعة وأقارب الدرجة الأولى فقط؛ العيادات حسب الحجز",
+  "other_hours_en": "Daily 24-hour reception for university staff and first-degree relatives only; clinics by appointment",
+  "lat": 31.0445458,
+  "lng": 31.358273,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Ophthalmic+Center+Mansoura+University&query_place_id=ChIJ8171Hted9xQRh2Qg5U89acI",
+  "source_url": "https://ophc.mans.edu.eg/index.php/component/content/article/266-units-departments-ar/2052-reception-and-emergency?Itemid=716"
+ },
+ {
+  "id": 5,
+  "name_ar": "مستشفى الباطنة التخصصي الجامعي",
+  "name_en": "University Specialized Medical Hospital",
+  "short_name_ar": "الباطنة التخصصي",
+  "short_name_en": "Internal Medicine",
+  "area_ar": "شارع الجمهورية · حي الجامعة",
+  "area_en": "El Gomhouria St · University district",
+  "kind": "internal",
+  "phone": "0502202176",
+  "phone_official": true,
+  "reception_days": [],
+  "reception_days_ar": [],
+  "reception_days_en": [],
+  "emergency_hours_ar": "يوجد استقبال لحالات الباطنة والكبد والقلب؛ جدول الطوارئ غير موثق",
+  "emergency_hours_en": "Emergency unit for internal medicine, liver and heart conditions; schedule not verified",
+  "other_hours_ar": "مواعيد العيادات والاستقبال: اتصل للتأكيد",
+  "other_hours_en": "Clinic and reception hours: call to confirm",
+  "lat": 31.0449981,
+  "lng": 31.3589877,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Specialized+Medical+Hospital+Mansoura+University&query_place_id=ChIJp_iI2pWd9xQRVwH4Zf35VJE",
+  "source_url": "https://smh.mans.edu.eg/index.php/call-us"
+ }
+]

@@ -84,7 +84,7 @@ class _BottomNav extends StatelessWidget {
             onTap: () => state.setTab(AppTab.cats),
           ),
           _NavItem(
-            label: 'السلة',
+            label: 'القائمة',
             icon: Icons.shopping_cart_outlined,
             activeIcon: Icons.shopping_cart_rounded,
             active: state.tab == AppTab.cart,
@@ -134,7 +134,7 @@ class _NavItem extends StatelessWidget {
         onTap: onTap,
         child: SizedBox(
           width: 72,
-          height: 60,
+          height: 70,
           child: Column(
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
@@ -149,23 +149,28 @@ class _NavItem extends StatelessWidget {
                       color: active ? AppColors.light : Colors.transparent,
                       borderRadius: BorderRadius.circular(999),
                     ),
-                    child: Icon(active ? activeIcon : icon, size: 22, color: fg),
+                    child: Icon(
+                      active ? activeIcon : icon,
+                      size: 22,
+                      color: fg,
+                    ),
                   ),
                   if (badge > 0)
-                    Positioned(
-                      top: -4,
-                      left: 8,
-                      child: _Badge(count: badge),
-                    ),
+                    Positioned(top: -4, left: 8, child: _Badge(count: badge)),
                 ],
               ),
               const SizedBox(height: 4),
-              Text(
-                label,
-                style: TextStyle(
-                  fontSize: 12,
-                  color: fg,
-                  fontWeight: active ? FontWeight.w700 : FontWeight.w400,
+              Flexible(
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    label,
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: fg,
+                      fontWeight: active ? FontWeight.w700 : FontWeight.w400,
+                    ),
+                  ),
                 ),
               ),
             ],
